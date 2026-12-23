@@ -1,32 +1,30 @@
 ---
 status: done
-synopsis: A group that understood structure better than anyone saw a better one. Why did they not change?
+synopsis: A group whose subject was structure saw a better one. Why did they not change?
 ---
 # Preface: Bourbaki and Category Theory {#sec-preface}
 
-In October 1956 about a dozen mathematicians met for a week in the small French town of Amboise. Since the 1930s they had shared a pen name, Nicolas Bourbaki, and a plan to write the foundations of mathematics again from the beginning, in a series called the *Elements of Mathematics*.
+In October 1956 a group of mathematicians met for a week in the small French town of Amboise. Since the 1930s they had shared a pen name, Nicolas Bourbaki, and a plan to write the foundations of mathematics again from the beginning, in a series called the *Elements of Mathematics*.
 
 The group had a newsletter that only its members read, *La Tribu*. The editor of that issue wrote, half in jest, that a “functor virus” had broken out at the meeting, and violently[@corry1992].
 
-Functors are a concept of category theory. Category theory was then a mathematical language a little more than ten years old. It does not look at what is inside an object, only at how objects are connected. Several of the younger people at the meeting liked it more and more.
+Functors are a concept of category theory: roughly, a way to exchange the things and connections of one field, all together, for those of another. Category theory was then a mathematical language a little more than ten years old. It does not look at what is inside an object, only at how objects are connected. Several members liked it more and more.
 
 Bourbaki had a language of its own, called “structure”. In its view mathematics studies structures of many kinds, and a structure can be defined rigorously with sets. The chapter that gives the definition had been approved for printing that summer.
 
 In the same summer the minutes also recorded that categories and functors were “very important” and needed a chapter of their own[@kromer2006].
 
-The chapter on “structure” came out the next year. It does not mention categories. The chapter on categories was discussed, promised and drafted in later years, and never published. In 1960 Grothendieck, the member who made the best use of categories, left Bourbaki. His letter speaks only of a personal quarrel and his own temper. The historian Krömer lists Bourbaki’s refusal of categories as one of the reasons[@kromer2006]. In 1980 Bourbaki published a volume on homological algebra, the field in which category theory had first shown its power. It still does not use the language of categories. [record]
+@fig-timeline lists what came before and after. The chapter on “structure” came out the next year. It does not mention categories. The chapter on categories was discussed, promised and drafted in later years, and never published. In 1960 Grothendieck, who used categories heavily in his own research, left Bourbaki. His letter speaks only of a personal quarrel and his own temper. The historian Krömer lists Bourbaki’s refusal of categories as one of the reasons[@kromer2006]. In 1980 Bourbaki published a volume on homological algebra, the field in which category theory had first proved useful. It still does not use the language of categories. [record]
 
 ```{figure}
 //| figure: timeline
 //| label: fig-timeline
-//| fig-cap: "Category theory took about thirty years to go from its first paper to a standard textbook. In the same period Bourbaki’s congresses discussed it many times, and the published books never adopted it. Dates from the papers of Corry and Krömer and from the books themselves."
+//| fig-cap: "Category theory took about thirty years to go from its first paper to a standard textbook. In the same period Bourbaki’s congresses discussed it many times, and the published books never adopted it. Dates from the papers of Corry and Krömer and from catalog records."
 ```
 
-@fig-timeline sets the two side by side. On one side a new language gradually takes shape. On the other a series of books never changes its language.
+What is strange about this? Bourbaki did understand. Eilenberg, one of the two founders of category theory, was a member. Nor did the group make light of it: “very important” were its own words. And it did not lack ability. Few people at the time had put as much work into “structure” as they had.
 
-What is strange about this? Bourbaki did understand. Eilenberg, one of the two founders of category theory, was a member. Nor did the group make light of it: “very important” were its own words. And it did not lack ability. One could say that nobody at the time knew better what a “structure” is.
-
-A group that understood structure better than anyone saw a better one. Why did they not change?
+A group whose subject was structure saw a better one. Why did they not change?
 
 ## The question of this book {#sec-pre-question}
 
@@ -61,7 +59,7 @@ On a question this large it is easy to write in such a way that nothing could pr
 
 For example, Gödel’s theorem is a theorem, and it is about formal systems. “Physics has stalled because of Gödel’s theorem” is a judgment, and in this book’s view it does not hold.
 
-Three kinds of facts that would overturn the book’s answer were also written down in advance. The conclusion goes through them one by one.
+Three kinds of facts would overturn the book’s answer. The conclusion goes through them one by one.
 
 ## What the chapters cover {#sec-pre-map}
 
