@@ -1,0 +1,37 @@
+# 中文版的结构。各章按此顺序编号；每章的 front matter 写明状态。
+title: 结构的限度
+subtitle: 知识的停滞与突破
+author: 欧长坤
+url: https://changkun.de/limits-of-structure/
+front:
+  - index.md
+  - preface.md
+parts:
+  - id: comparison
+    title: "结构与结构的比较"
+    intro: comparison/index.md
+    chapters:
+      - comparison/01-structure.md
+      - comparison/02-equivalence.md
+      - comparison/03-cost.md
+  - id: stagnation
+    title: "停滞的原因"
+    intro: stagnation/index.md
+    chapters:
+      - stagnation/04-limits.md
+      - stagnation/05-tools.md
+      - stagnation/06-lockin.md
+  - id: change
+    title: "突破与传承"
+    intro: change/index.md
+    chapters:
+      - change/07-ways-out.md
+      - change/08-inheritance.md
+back:
+  - conclusion.md
+  - appendix/a-terms.md
+  - appendix/b-theorems.md
+  - appendix/c-models.md
+  - appendix/d-claims.md
+  - appendix/e-people.md
+  - changelog.md
