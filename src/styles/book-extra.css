@@ -49,6 +49,15 @@ figcaption { text-wrap: pretty; }
 /* A table of terms, dates or functions: the first column, which names the row, keeps
    its words on one line where it can and the other columns take the rest. */
 .table-wrap td:first-child { min-width: 5.5em; }
+/* On a phone a table of four columns still shows whole: smaller text, closer columns,
+   and cells that may break anywhere. */
+@media (max-width: 480px) {
+  .table-wrap table { font-size: 13px; }
+  .table-wrap :is(th, td) { padding-inline: 5px; }
+  .table-wrap :is(th, td):first-child { min-width: 4em; padding-left: 0; }
+  .table-wrap :is(th, td):last-child { padding-right: 0; }
+  .table-wrap .cell-short { white-space: normal !important; }
+}
 
 /* The preface above the parts in the landing page's contents, and the closing pages
    below them, set like a part's heading. */
