@@ -16,7 +16,7 @@ const labels = {
     first: "先做", second: "再做",
   },
   en: {
-    turns: "turning a square", add: "adding 0 to 3, wrapping at 4", mult: "multiplying 1, i, −1, −i", rect: "the symmetries of a rectangle",
+    turns: "turning a square", add: "addition, 0 to 3", mult: "multiplying 1, i, −1, −i", rect: "the symmetries of a rectangle",
     same: "First {a}, then {b}, makes {c}. On the right, {x} and {y} make {z}, in the very same cell. The two tables differ only in names.",
     diff: "First {a}, then {b}, makes {c}. On the right, {x} and {y} make {z}, somewhere else. Every move on the right undoes itself when done twice; a turn of 90° does not. No renaming can match the two.",
     diffok: "First {a}, then {b}, makes {c}. On the right, {x} and {y} make {z}. This cell matches, but others do not: try 90° and 90°.",
