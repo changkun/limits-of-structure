@@ -33,10 +33,10 @@ export function coverArt(seed = 19561013): string {
   const turn = (17 * Math.PI) / 180, B = 33;
   for (let j = -16; j < 20; j++) for (let i = -16; i < 22; i++) {
     const u = i * B, v = j * B, x = 214 + u * Math.cos(turn) - v * Math.sin(turn), y = 214 + u * Math.sin(turn) + v * Math.cos(turn);
-    if (y < edge(x) - 8 && !tri.some((t) => Math.hypot(t.x - x, t.y - y) < 20) && y > 150 && x > -B && x < W + B) sq.push({ x, y });
+    if (y < edge(x) - 8 && !tri.some((t) => Math.hypot(t.x - x, t.y - y) < 20) && y > 214 && x > -B && x < W + B) sq.push({ x, y });
   }
   // How clearly the upper crystal is drawn: strong at the boundary, gone under the title.
-  const seen = (p: P) => Math.max(0, Math.min(1, (p.y - 168) / 150));
+  const seen = (p: P) => Math.max(0, Math.min(1, (p.y - 236) / 100));
   const bond = (a: P, b: P, color: string, width: number, o: number) => out.push(`<path d="M${f(a.x)} ${f(a.y)}L${f(b.x)} ${f(b.y)}" stroke="${color}" stroke-width="${width}" stroke-opacity="${o.toFixed(2)}"/>`);
   const bonds = (pts: P[], len: number, o: (p: P) => number) => pts.forEach((a, i) => pts.forEach((b, k) => { if (k > i && Math.abs(dist(a, b) - len) < 1) bond(a, b, INK, 1.1, o({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 })); }));
   bonds(tri, A, () => 0.62);
