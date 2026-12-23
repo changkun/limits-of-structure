@@ -19,16 +19,17 @@ const ROWS: Row[] = [
   { from: 1637, to: 1995, kind: "found", zh: "费马大定理", en: "Fermat's last theorem" },
   { from: 1742, to: NOW, kind: "open", zh: "哥德巴赫猜想", en: "Goldbach's conjecture" },
   { from: 1852, to: 1976, kind: "found", zh: "四色定理", en: "Four colours" },
-  { from: 1859, to: NOW, kind: "open", zh: "黎曼猜想", en: "The Riemann hypothesis" },
+  { from: 1859, to: 2026, kind: "found", zh: "黎曼猜想", en: "The Riemann hypothesis" },
   { from: 1878, to: 1963, kind: "never", zh: "连续统假设", en: "The continuum hypothesis" },
+  { from: 1971, to: NOW, kind: "open", zh: "P 与 NP 是否相同", en: "Whether P equals NP" },
 ];
 const labels = {
   zh: {
-    line: "{y} 年，这 {n} 个问题里有 {k} 个悬而未决。当时的人分不清它们属于哪一种。", now: "到今天，8 个问题里还有 {k} 个悬而未决，仍然不知道它们属于哪一种。",
+    line: "{y} 年，这 {n} 个问题里有 {k} 个悬而未决。当时的人分不清它们属于哪一种。", now: "到今天，{n} 个问题里还有 {k} 个悬而未决，仍然不知道它们属于哪一种。",
     found: "找到了证明", never: "证明了在规则之内做不到", open: "悬而未决",
   },
   en: {
-    line: "In {y}, {k} of the {n} questions asked by then were open, and nobody could tell which kind they were.", now: "Today {k} of the 8 questions are still open, and still nobody can tell which kind they are.",
+    line: "In {y}, {k} of the {n} questions asked by then were open, and nobody could tell which kind they were.", now: "Today {k} of the {n} questions are still open, and still nobody can tell which kind they are.",
     found: "a proof was found", never: "shown to be impossible within the rules", open: "open",
   },
 };
