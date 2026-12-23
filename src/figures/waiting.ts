@@ -17,8 +17,8 @@ const labels = {
     x: "人数", y: "九成的人换过去要几轮", all: "人人互相往来", near: "每人只和左右两人往来", r: " {n} 轮", w: " {n} 万轮", y8: " {n} 亿轮",
   },
   en: {
-    line: "Threshold {p}%. With 40 people the wait is {a} when everyone meets everyone, and {b} when each meets only two neighbours.", never: "long: most histories do not get there in 400 rounds",
-    x: "number of people", y: "rounds until nine in ten have switched", all: "everyone meets everyone", near: "each meets two neighbours", r: "{n} rounds", w: "{n} thousand rounds", y8: "{n} million rounds",
+    line: "Threshold {p}%. With 40 people the wait is {a} when everyone deals with everyone, and {b} when each deals with only two neighbors.", never: "long: most histories do not get there in 400 rounds",
+    x: "number of people", y: "rounds until nine in ten have switched", all: "everyone deals with everyone", near: "each deals with two neighbors", r: "{n} rounds", w: "{n} thousand rounds", y8: "{n} million rounds",
   },
 };
 type P = { t: number; noise: number };
@@ -63,7 +63,7 @@ function render(st: State<P>, lang: Lang): string {
 
 export default defineFigure({
   name: "waiting",
-  title: { en: "Who meets whom decides how long the wait is", zh: "和谁往来，决定要等多久" },
+  title: { en: "Who deals with whom decides how long the wait is", zh: "和谁往来，决定要等多久" },
   labels,
   params: {
     t: { kind: "range", label: { en: "Cost of a translation", zh: "翻译代价" }, min: 2, max: 10, default: 4, step: 1 },

@@ -18,7 +18,7 @@ const ROWS: Row[] = [
   { from: 1545, to: 1824, kind: "never", zh: "五次方程的求根公式", en: "A formula for the quintic" },
   { from: 1637, to: 1995, kind: "found", zh: "费马大定理", en: "Fermat's last theorem" },
   { from: 1742, to: NOW, kind: "open", zh: "哥德巴赫猜想", en: "Goldbach's conjecture" },
-  { from: 1852, to: 1976, kind: "found", zh: "四色定理", en: "Four colours" },
+  { from: 1852, to: 1976, kind: "found", zh: "四色定理", en: "Four colors" },
   { from: 1859, to: 2026, kind: "found", zh: "黎曼猜想", en: "The Riemann hypothesis" },
   { from: 1878, to: 1963, kind: "never", zh: "连续统假设", en: "The continuum hypothesis" },
   { from: 1971, to: NOW, kind: "open", zh: "P 与 NP 是否相同", en: "Whether P equals NP" },

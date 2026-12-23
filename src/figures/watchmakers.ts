@@ -17,9 +17,9 @@ const labels = {
     x: "装一个零件时被打断的机会（%）", y: "装好一块表平均要动手几次", one: "一次装完", two: "先装部件",
   },
   en: {
-    line: "Each part added has a {p}% chance of an interruption. In one piece a watch takes {a} operations on average, in subassemblies {b}.",
-    calm: "With no interruptions, one piece takes {a} operations and subassemblies take {b}, a little more.",
-    x: "chance of an interruption at each part (%)", y: "operations to finish one watch, on average", one: "in one piece", two: "subassemblies first",
+    line: "Each part added has a {p}% chance of an interruption. In one piece a watch takes {a} steps on average, in units {b}.",
+    calm: "With no interruptions, one piece takes {a} steps and units take {b}, a little more.",
+    x: "chance of an interruption at each part (%)", y: "steps to finish one watch, on average", one: "in one piece", two: "units first",
   },
 };
 type P = { p: number; size: number };
@@ -57,7 +57,7 @@ export default defineFigure({
   labels,
   params: {
     p: { kind: "range", label: { en: "Chance of an interruption", zh: "被打断的机会" }, min: 0, max: 1.5, default: 1, step: 0.1, unit: { en: "%", zh: "%" } },
-    size: { kind: "choice", label: { en: "Parts in a subassembly", zh: "每个部件几个零件" }, options: [{ value: 5, label: { en: "5", zh: "5" } }, { value: 10, label: { en: "10", zh: "10" } }, { value: 32, label: { en: "32", zh: "32" } }], default: 10 },
+    size: { kind: "choice", label: { en: "Parts in a unit", zh: "每个部件几个零件" }, options: [{ value: 5, label: { en: "5", zh: "5" } }, { value: 10, label: { en: "10", zh: "10" } }, { value: 32, label: { en: "32", zh: "32" } }], default: 10 },
   },
   render: (st, lang) => render(st as State<P>, lang),
   describe: (st, lang) => sentence((st as State<P>).p, lang),
