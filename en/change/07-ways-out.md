@@ -26,12 +26,12 @@ $$ {#eq-wo-threshold}
 Here $\varepsilon$ is the extra benefit of each use of the new structure, $K$ is the cost of learning it, $T$ is the number of uses to come, and $t$ is the cost of one translation when working with someone who has not switched. Besides this formula, one more thing matters a great deal: who deals with whom.
 
 :::: {.table #tbl-four-ways title="What each of the four ways changes"}
-| Way | What it mainly changes | When it helps |
+| Way | What it mainly changes | Helps only when |
 |---|---|---|
-| Split one large step into small ones | The ratio of the benefit of each step to the cost of translation | Only if the cost of translation falls by more than the benefit |
-| Build the new structure inside the old one | The cost of translation $t$, the cost of learning $K$, and doubts about the new structure | Only if the benefit of the new structure exceeds the cost of learning |
-| Signals from outside | The benefit of the old structure falls, which means that $\varepsilon$ grows | Only if there is already another structure to switch to |
-| Several structures side by side that can be translated into one another | The share of the people around who have already switched | Only if the share nearby exceeds the threshold |
+| Split one large step into small ones | The ratio of the benefit of each step to the cost of translation | The cost of translation falls by more than the benefit |
+| Build the new structure inside the old one | The cost of translation $t$, the cost of learning $K$, and doubts about the new structure | The benefit of the new structure exceeds the cost of learning |
+| Signals from outside | The benefit of the old structure falls, which means that $\varepsilon$ grows | There is already another structure to switch to |
+| Several structures side by side that can be translated into one another | The share of the people around who have already switched | The share nearby exceeds the threshold |
 ::::
 
 @tbl-four-ways is the outline of this chapter. [judgment] Doubts about the new structure have no term of their own in the formula. The four ways are taken in turn below.
@@ -84,7 +84,7 @@ The first two ways both start from the inside. But a structure often has no rule
 
 The signal often comes from outside, and says that the old structure does not match the things it talks about.
 
-The ellipse on which Mercury circles the Sun is itself slowly turning. In Newton’s mechanics, the pull of the other planets explains most of this, and a very small remainder is left unexplained. The difference that Le Verrier calculated in 1859 was 38 arcseconds per hundred years [@leverrier1859], later corrected to about 43 arcseconds. At this rate the ellipse would take three million years to turn once. [record]
+The ellipse on which Mercury circles the Sun is itself slowly turning. In Newton’s mechanics, the pull of the other planets explains most of this, and a very small remainder is left unexplained. The difference that Le Verrier calculated in 1859 was 38 arcseconds per hundred years [@leverrier1859], later corrected to about 43 arcseconds. If this difference alone turned the ellipse, one full turn would take three million years. [record]
 
 How could so small a difference overturn a theory? At first it overturned nothing. Le Verrier had earlier solved a similar puzzle with the same mechanics. Uranus did not move as it should. He inferred that there was another planet farther out and calculated its position, and people found Neptune there. So he did the same for Mercury, and inferred that there was another planet near the Sun, which was named Vulcan. Some people reported that they had seen it. For several decades afterwards astronomers searched again and again during solar eclipses, and by 1908 it was largely settled that there was nothing there.
 
@@ -108,7 +108,7 @@ The economic historian Mokyr explains early modern Europe with similar reasons [
 
 The philosopher Chang goes further. He studied the history of chemistry again and argues that some of the theories that were discarded were given up too early, and that several practices side by side are better for chemistry. He therefore calls for actively cultivating several systems [@chang2012]. Whether one agrees with him or not, this shows how the fourth way differs from the first three. It does not depend on some person finding a better structure. It depends on other structures not having been cleared away beforehand.
 
-More choice is not always a good thing either. The mathematician Braess gave an example in 1968. Six streams of cars are divided evenly between two routes, and every car takes 83. Then a new road is built that looks very fast, every car picks the fastest way for itself, and every car ends up taking 92 (the original gives no unit of time) [@braess2005]. [model] The extra choice changes what everyone does. The same holds for structures side by side. If everyone has to work every day with people who use different structures, the cost of translation eats up the benefit of variety.
+More choice is not always a good thing either. The mathematician Braess gave an example in 1968. Six streams of cars are divided evenly between two routes, and every car takes 83. Then a new road is built that looks very fast, every car picks the fastest way for itself, and every car ends up taking 92 (the original paper gives no unit of time) [@braess2005]. [model] The extra choice changes what everyone does. The same holds for structures side by side. If everyone has to work every day with people who use different structures, the cost of translation eats up the benefit of variety.
 
 ## The trouble with an overall system {#sec-wo-supersystem}
 
@@ -126,7 +126,7 @@ A machine can go on writing new sentences without end, none of which anyone has 
 
 The real change is that new **building blocks** appear: parts that can be used again and again later to make other things. The concept of a “group” is a building block. With it, dozens of different arguments became one. A library of functions in programming is another. What a building block changes is the cost of everything that is done afterwards.
 
-This gives a test that can be carried out. Add the new thing to the vocabulary, and see whether everything that already exists can now be written more briefly. If the vocabulary has grown a little and the whole content has shrunk by more, it is a new building block. The first side topic of this chapter uses a small example to show how to calculate this.
+This gives a test that can be carried out. Add the new thing to the vocabulary, and see whether everything that already exists can now be written more briefly. If the vocabulary has grown a little and the whole content has shrunk by more, it is a new building block. The side topic of this chapter uses a small example to show how to calculate this.
 
 The test has limits. It looks only at whether the existing content can be written more briefly, and cannot see what a new building block will bring in the future. When adjoint functors were proposed, only some of the examples were known, and their greater use appeared only later.
 

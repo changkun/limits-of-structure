@@ -10,7 +10,7 @@ Now do it again: 128 times 47.
 
 The two problems are the same problem, and the answer to both is 6,016. In the second notation it takes 6 multiplications of single digits and 10 written digits to get there. In the first, one can proceed like this. Rewrite XLVII as XXXXVII, so that there are 7 letters on each side. Multiply every letter by every letter on the other side, 49 times in all. Then gather the resulting letters: five I’s are exchanged for one V, two V’s for one X, and so on. Leaving out the rewriting step, this takes 69 written letters.
 
-The two notations can express the same whole numbers, and the same addition and multiplication. In the terms of @sec-equivalence there is a complete translation between them. The effort they take is not the same.
+The two notations can express the same integers, and the same addition and multiplication. In the terms of @sec-equivalence there is a complete translation between them. The effort they take is not the same.
 
 This example invites a conclusion that comes too fast: Roman numerals were hard to use, and so they were dropped. Chrisomalis, who studies the history of numerals, warns that the Romans usually calculated with pebbles or an abacus and used numerals mainly to write down the result. To say that they gave up these numerals because calculating with them was hard is to project today’s habits onto the ancients [@chrisomalis2020]. The procedure above, too, is only one that would work. Most of the details of how the Romans calculated with numerals have been lost.
 
@@ -50,9 +50,9 @@ What abbreviations do is even clearer in the next kind of cost.
 
 Now the second kind, the length of a proof. Start with a simple example.
 
-There is a very long ladder, and two things are known: one can stand on rung 0, and from whichever rung one stands on, one can climb 1 more. The task is to prove that rung 1,024 can be reached.
+There is a very long ladder, and two things are known: one can stand on rung 0, and from whichever rung one stands on, one can climb one more. The task is to prove that rung 1,024 can be reached.
 
-The most direct proof goes rung by rung: rung 0 can be reached, so rung 1 can be reached; rung 1 can be reached, so rung 2 can be reached. Written out in this way, “climb 1 more” is used 1,024 times.
+The most direct proof goes rung by rung: rung 0 can be reached, so rung 1 can be reached; rung 1 can be reached, so rung 2 can be reached. Written out in this way, “climb one more” is used 1,024 times.
 
 One can also begin by proving some sentences in between.
 
@@ -119,7 +119,7 @@ This means: if one side has a proof of length $m$, the other side has a proof wh
 
 The reasoning is outlined in [Appendix B](@@ROOT@@en/appendix/b-theorems.html). There were results of this kind long before: Cook and Reckhow proved that the various textbook rules for propositional logic, whichever axioms and connectives are chosen, can also be translated into one another with proof lengths that differ only by a polynomial [@cook1979; @reckhow1976]. [theorem]
 
-A polynomial difference is not always small in practice. Suppose one wants to say “an odd number of these 32 propositions are true”. With a word for “exactly one of the two holds”, each proposition is written only once. With only “and”, “or” and “not”, the propositions have to be written at least 1,024 times in all [@rossman2019]. [theorem] If a proof becomes ten times longer, people may give up. But this is a different matter from an exponential difference: more time and more hands can make up for the first, and they cannot make up for the second.
+A polynomial difference is not always small in practice. Suppose one wants to say “an odd number of these 32 propositions are true”. With a word for “exactly one of them holds”, each proposition is written only once. With only “and”, “or” and “not”, the propositions have to be written at least 1,024 times in all [@rossman2019]. [theorem] If a proof becomes ten times longer, people may give up. But this is a different matter from an exponential difference: more time and more hands can make up for the first, and they cannot make up for the second.
 
 ## The effort people make {#sec-co-people}
 
@@ -201,4 +201,4 @@ When $c$ is greater than 1 nobody translates, and the difference is $\lambda_B -
 
 @eq-co-rate says that faster discovery is not in itself a large benefit. It has to be multiplied by the cost of translation. When translation takes almost no effort, $c$ is close to 0. Then however fast B is, those who stay with A lose almost nothing, because they can take over the results of B at any time.
 
-This gives the cost of translation two sides. When it is low, people gain much from elsewhere: there is little to stop them from changing structure, and also little to make them change. When it is high, the benefit of changing is large, but those who change pay more for every collaboration. @sec-lockin puts the two sides into one calculation.
+This gives the cost of translation two sides. When translation is cheap, people gain much from elsewhere: there is little to stop them from switching to another structure, and also little to make them switch. When it is expensive, the benefit of switching is large, but those who switch pay more for every collaboration. @sec-lockin puts the two sides into one calculation.

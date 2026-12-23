@@ -4,7 +4,7 @@ synopsis: Whether people can see a new structure is decided jointly by the struc
 ---
 # Cognition and Tools: How People Find New Structures {#sec-tools}
 
-On December 11, 1610, Galileo sent an anagram to Prague. Its readable meaning was “These things are still unripe, and reading them now does me no good.” Three weeks later he gave the solution. The same letters, in a different order, say “The mother of the god of love imitates the looks of the moon goddess” [@kepler1611].
+On December 11, 1610, Galileo sent an anagram to Prague. As it stood, it said “These things are still unripe, and reading them now does me no good”. Three weeks later he gave the solution. The same letters, in a different order, say “The mother of the god of love imitates the looks of the moon goddess” [@kepler1611].
 
 The mother of the god of love is Venus, and the moon goddess is the Moon. Through his telescope he had seen that Venus waxes and wanes as the Moon does. [record]
 
@@ -149,6 +149,6 @@ Suppose people have already seen a better structure. Will they switch to it? Tha
 
 In 2000 the linguist Lakoff and the cognitive psychologist Núñez made a stronger claim: almost all mathematical concepts start from the experience of the body and are built up through layer upon layer of metaphor [@lakoffnunez2000]. Putting several things together is the source of addition. Walking along a path is the source of the number line. Something that repeats on and on, together with an imagined end point, is the source of infinity.
 
-Mathematicians responded with both approval and criticism. Madden said that the idea of metaphor at work in mathematical thinking is very attractive, but that in the book almost anything can be called a metaphor, and the word then loses its meaning. What is needed is a standard by which different people can independently find the same metaphors [@madden2001]. Gold held that the book asks good questions, and pointed out quite a few mathematical errors in its part on infinitesimals [@gold2001]. Davis argued that the authors slide from describing how people think to prescribing how they ought to think, and that they offer no cognitive evidence [@davis2005].
+The reviews contain both approval and criticism. Madden said that the idea of metaphor at work in mathematical thinking is very attractive, but that in the book almost anything can be called a metaphor, and the word then loses its meaning. What is needed is a standard by which different people can independently find the same metaphors [@madden2001]. Gold held that the book asks good questions, and pointed out quite a few mathematical errors in its part on infinitesimals [@gold2001]. Davis argued that the authors slide from describing how people think to prescribing how they ought to think, and that they offer no cognitive evidence [@davis2005].
 
 The question the book raises is a good one. If the answer is yes, then the structures people can make are limited by the body too, while a machine without a body might take other paths. The evidence so far is not enough to answer it.
