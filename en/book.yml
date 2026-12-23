@@ -1,0 +1,37 @@
+# The English edition: the same pages at the same paths as the Chinese original.
+title: The Limits of Structure
+subtitle: How Knowledge Stalls and Moves On
+author: Changkun Ou
+url: https://changkun.de/limits-of-structure/en/
+front:
+  - index.md
+  - preface.md
+parts:
+  - id: comparison
+    title: "Comparing Structures"
+    intro: comparison/index.md
+    chapters:
+      - comparison/01-structure.md
+      - comparison/02-equivalence.md
+      - comparison/03-cost.md
+  - id: stagnation
+    title: "Why Knowledge Stalls"
+    intro: stagnation/index.md
+    chapters:
+      - stagnation/04-limits.md
+      - stagnation/05-tools.md
+      - stagnation/06-lockin.md
+  - id: change
+    title: "Breaking Out and Passing On"
+    intro: change/index.md
+    chapters:
+      - change/07-ways-out.md
+      - change/08-inheritance.md
+back:
+  - conclusion.md
+  - appendix/a-terms.md
+  - appendix/b-theorems.md
+  - appendix/c-models.md
+  - appendix/d-claims.md
+  - appendix/e-people.md
+  - changelog.md

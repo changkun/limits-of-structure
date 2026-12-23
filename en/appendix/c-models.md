@@ -14,7 +14,7 @@ Ptolemy’s Venus is never more than half lit, and this does not depend on the p
 
 ## Preserving a skill {.unnumbered}
 
-Used in @sec-to-loss. The form follows Henrich’s model[@henrich2004], and the parameters are illustrative. The level each person learns equals the best level of the previous generation minus 1, plus a random number. The random number follows a Gumbel distribution with scale 0.4. Its mean is about 0.23, so on average a person is 0.77 below the best of the previous generation. The best of $N$ people changes in each generation, on average, by
+Used in @sec-to-loss. The form follows Henrich’s model [@henrich2004], and the parameters are illustrative. The level each person learns equals the best level of the previous generation minus 1, plus a random number. The random number follows a Gumbel distribution with scale 0.4. Its mean is about 0.23, so on average a person is 0.77 below the best of the previous generation. The best of $N$ people changes in each generation, on average, by
 $$
 0.4\,(\gamma + \ln N) - 1, \qquad \gamma \approx 0.577 .
 $$

@@ -6,15 +6,15 @@ synopsis: A group whose subject was structure saw a better one. Why did they not
 
 In October 1956 a group of mathematicians met for a week in the small French town of Amboise. Since the 1930s they had shared a pen name, Nicolas Bourbaki, and a plan to write the foundations of mathematics again from the beginning, in a series called the *Elements of Mathematics*.
 
-The group had a newsletter that only its members read, *La Tribu*. The editor of that issue wrote, half in jest, that a “functor virus” had broken out at the meeting, and violently[@corry1992].
+The group had a newsletter that only its members read, *La Tribu*. The editor of that issue wrote, half in jest, that a “functor virus” had broken out at the meeting, and violently [@corry1992].
 
 Functors are a concept of category theory: roughly, a way to exchange the things and connections of one field, all together, for those of another. Category theory was then a mathematical language a little more than ten years old. It does not look at what is inside an object, only at how objects are connected. Several members liked it more and more.
 
 Bourbaki had a language of its own, called “structure”. In its view mathematics studies structures of many kinds, and a structure can be defined rigorously with sets. The chapter that gives the definition had been approved for printing that summer.
 
-In the same summer the minutes also recorded that categories and functors were “very important” and needed a chapter of their own[@kromer2006].
+In the same summer the minutes also recorded that categories and functors were “very important” and needed a chapter of their own [@kromer2006].
 
-@fig-timeline lists what came before and after. The chapter on “structure” came out the next year. It does not mention categories. The chapter on categories was discussed, promised and drafted in later years, and never published. In 1960 Grothendieck, who used categories heavily in his own research, left Bourbaki. His letter speaks only of a personal quarrel and his own temper. The historian Krömer lists Bourbaki’s refusal of categories as one of the reasons[@kromer2006]. In 1980 Bourbaki published a volume on homological algebra, the field in which category theory had first proved useful. It still does not use the language of categories. [record]
+@fig-timeline lists what came before and after. The chapter on “structure” came out the next year. It does not mention categories. The chapter on categories was discussed, promised and drafted in later years, and never published. In 1960 Grothendieck, who used categories heavily in his own research, left Bourbaki. His letter speaks only of a personal quarrel and his own temper. The historian Krömer lists Bourbaki’s refusal of categories as one of the reasons [@kromer2006]. In 1980 Bourbaki published a volume on homological algebra, the field in which category theory had first proved useful. It still does not use the language of categories. [record]
 
 ```{figure}
 //| figure: timeline
