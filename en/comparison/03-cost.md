@@ -12,7 +12,7 @@ The two problems are the same problem, and the answer to both is 6,016. In the s
 
 The two notations can express the same whole numbers, and the same addition and multiplication. In the terms of @sec-equivalence there is a complete translation between them. The effort they take is not the same.
 
-This example invites a conclusion that comes too fast: Roman numerals were hard to use, and so they were dropped. Chrisomalis, who studies the history of numerals, warns that the Romans usually calculated with pebbles or an abacus and used numerals mainly to write down the result. To say that they gave up these numerals because calculating with them was hard is to project today’s habits onto the ancients[@chrisomalis2020]. The procedure above is also only one that works. How the Romans calculated with numerals is mostly lost in its details.
+This example invites a conclusion that comes too fast: Roman numerals were hard to use, and so they were dropped. Chrisomalis, who studies the history of numerals, warns that the Romans usually calculated with pebbles or an abacus and used numerals mainly to write down the result. To say that they gave up these numerals because calculating with them was hard is to project today’s habits onto the ancients[@chrisomalis2020]. The procedure above, too, is only one that would work. Most of the details of how the Romans calculated with numerals have been lost.
 
 Schlimm and Neth wrote programs to compare the two notations[@schlimm2008]. Over all multiplication problems with numbers from 1 to 100, the multiplication table is consulted on average nearly seven times as often with Roman numerals as with Arabic ones. But the table that has to be memorized is half the size, with only 49 entries against 100 for Arabic numerals. There are several kinds of cost, and where one is lower another may be higher.
 
@@ -99,7 +99,7 @@ The ladder in @fig-ladder and the pigeons here make the same point. What can be 
 
 The third kind of cost is the hardest to deal with: even a short proof may not be found.
 
-To check a proof, one only has to read it line by line. To find a proof, one has to pick the few right steps out of many possible ones. Could there be an automatic method that, whenever a short proof exists, finds one about as short in a reasonable time?
+To check a proof, one only has to read it line by line. To find a proof, one has to pick the few right steps out of many possible ones. Could there be an automatic method that, whenever a short proof exists, finds one nearly as short in a reasonable time?
 
 For resolution the answer is very probably no. Atserias and Müller proved that if there were such a method, then every problem whose answers are easy to check could be solved quickly, such as drawing up a complicated timetable[@atserias2020]. In computer science these are called NP problems. Most researchers believe that the hardest of them have no fast method of solution, but nobody has yet been able to prove it, so this conclusion rests on that conjecture. [theorem]
 
@@ -134,11 +134,11 @@ Take a problem about pulleys. One can write down, sentence by sentence, how each
 
 Their distinction is exactly what this chapter is about. The first three levels of equivalence in @sec-equivalence all belong to the first kind. What people care about is often the second.
 
-The two formulations of quantum mechanics are another case. In the autumn of 1925 Pauli calculated the energies of the hydrogen atom with matrix mechanics, by an extremely laborious route, and published the result the next year[@pauli1926]. Schrödinger solved the same problem with his wave equation, using differential equations, which physicists had long been familiar with, and textbooks still present it that way today. The two sides reached the same energies. [record] “Familiar” does a good deal of work here: whether a notation saves effort also depends on what its users have learned before.
+The two formulations of quantum mechanics are another case. In the autumn of 1925 Pauli calculated the energies of the hydrogen atom with matrix mechanics, by an extremely laborious route, and published the result the next year[@pauli1926]. Schrödinger solved the same problem with his wave equation, using differential equations, which physicists had long been familiar with, and textbooks still present it that way today. The two sides reached the same energies. [record] The word “familiar” matters a great deal here: whether a notation saves effort also depends on what its users have learned before.
 
 ## The example of Bourbaki {#sec-co-bourbaki}
 
-Bourbaki and category theory both dealt with one and the same topic, so they can be compared.
+Bourbaki and category theory have both dealt with the same topic, so the two can be compared.
 
 Many mathematical constructions have a common form. Join letters freely into words, and the result is a free group. Fill in a number line that has gaps, and the result is the real numbers. Each is “the most economical of the things that meet the requirements”, and every other thing that meets them can be obtained from it in exactly one way. This is called a **universal construction**.
 
@@ -163,7 +163,7 @@ Here are the results of this chapter side by side:
 | How fast people reach conclusions from diagrams and from text | No general result; it depends on the task | Larkin and Simon |
 ::::
 
-One thread runs through @tbl-costs. To call translation cheap here means that the translated text is not much longer than the original and that finding it takes no effort. Between tally marks and decimal notation the rule of translation is simple, but the translated text can be too long to write down, so this translation counts as expensive. In this sense, wherever translation is cheap the difference is small, and where the difference is enormous translation itself is expensive too. To translate a proof that uses lemmas into a system that has none, each use has to be written out again. The reason is this: if it is cheap to translate proofs in B into proofs in A, then people who use A can simply find a proof in B first and translate it, and A will not be much worse than B.
+One thread runs through @tbl-costs. To call translation cheap here means that the translated text is not much longer than the original and that finding it takes no effort. Between tally marks and decimal notation the rule of translation is simple, but the translated text can be too long to write down, so this translation counts as expensive. In this sense, wherever translation is cheap the difference is small, and where the difference is enormous translation itself is expensive too. When a proof that uses lemmas is translated into a system that has none, each use has to be written out again. The reason is this: if it is cheap to translate proofs in B into proofs in A, then people who use A can simply find a proof in B first and translate it, and A will not be much worse than B.
 
 So the answer to the question “does it still matter which structure is used?” is: it depends on the cost of translation. [judgment]
 

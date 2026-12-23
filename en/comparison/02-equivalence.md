@@ -6,7 +6,7 @@ synopsis: Whether two ways of writing count as one structure depends on what a t
 
 The plane geometry taught in school has two basic kinds of thing: points and lines. When Hilbert rewrote the axioms of geometry in 1899, the part about the plane also started from these two, points and lines[@hilbert1899].
 
-Tarski wrote it in another way. In his geometry every letter stands for a point, and lines are never mentioned separately[@tarski1999]. To say “C is on the line AB”, one says that one of the three points A, B and C lies between the other two. Much of what plane geometry says about lines can be turned into statements about points.
+Tarski wrote it in another way. In his geometry every letter stands for a point, and lines are never mentioned separately[@tarski1999]. To say “C is on the line AB”, Tarski says that one of the three points A, B and C lies between the other two. Much of what plane geometry says about lines can be turned into statements about points.
 
 Others have gone the opposite way. In 1975 Schwabhäuser and Szczerba studied a way of writing that speaks only of lines[@schwabhauser1975]. Every letter stands for a line, and points never appear. In the plane only two things need to be spoken of: whether two lines are perpendicular, and whether three lines meet at one point. To say “a point”, one says two lines that meet.
 
@@ -73,7 +73,7 @@ Intuition still says that they are about the same thing, because lines can be **
 
 This way of making things uses the three things of @sec-structure. First it says what the new objects are, namely pairs of lines. Then it says when they count as the same, namely when they meet in the same place. If a translation is allowed to make new objects like this, the result is the third level, Morita equivalence. In 2017 Barrett and Halvorson showed that the geometry of points alone and the geometry of lines alone are equivalent at this level[@barrett2017]. [theorem]
 
-The mathematics in common use makes new objects in this way everywhere. A fraction is a pair of integers, and two pairs count as the same when cross-multiplying gives equal results. The integers and the rational numbers can both be made in this way out of the natural numbers, and the complex numbers can be made in this way out of the real numbers.
+The mathematics in common use makes new objects in this way everywhere. A fraction is a pair of integers, and two pairs count as the same when cross-multiplying gives equal results. The integers and the rational numbers can both be made in this way out of the natural numbers. The complex numbers are simpler still: a complex number is a pair of real numbers.
 
 ### What the fourth level misses {#sec-eq-categorical}
 
@@ -108,7 +108,7 @@ Three relations are often called “equivalence” and are in fact much weaker.
 | used for the same work | that both are good enough for the people who use them | any of the above |
 ::::
 
-There is one relation that lies in between: each side interprets the other, and both round trips lead back to the start. It is stronger than each being able to interpret the other, and looser than definitional equivalence, because it allows several old objects together to stand for one new object. This is the relation that, as said above, ZF and ZFC cannot have.
+One relation lies between mutual interpretation and definitional equivalence: each side interprets the other, and both round trips lead back to the start. It is stronger than each being able to interpret the other, and looser than definitional equivalence, because it allows several old objects together to stand for one new object. This is the relation that, as said above, ZF and ZFC cannot have.
 
 Keeping these relations apart will be useful later. Before saying that a field of study “has changed its structure” or “has only changed its wording”, one has to say at which level the comparison is made.
 
@@ -122,9 +122,9 @@ Going the other way does not always work.
 
 First, what the other way means. Given a category, can we find a set for each object, and for each arrow a map between sets? There are two requirements: when arrows are joined, the maps are joined in the same way; and different arrows between two objects give different maps. If we can do this, the category can be seen as “some sets and the maps between them”, and Bourbaki’s way of writing covers it.
 
-In 1970 Freyd proved that for one very commonly used category this cannot be done[@freyd1970]. Its objects are spaces with one chosen point, and its arrows are continuous maps between spaces, but two maps count as the same arrow whenever one can be continuously deformed into the other. Mathematicians who study shapes use it every day. Freyd’s conclusion is that however sets are picked for it, there are always two different arrows that get mixed up. [theorem] The trouble again lies in “what counts as the same”. Once many maps have been counted as one, there is no longer a consistent way to see the remaining arrows as maps between sets. Another of the causes is that the size of the spaces is not limited. If only spaces put together from finitely many pieces are used, such sets can be found.
+In 1970 Freyd proved that for one very commonly used category this cannot be done[@freyd1970]. Its objects are spaces with one chosen point, and its arrows are continuous maps that keep this point, but two maps count as the same arrow whenever one can be continuously deformed into the other. Mathematicians who study shapes use it every day. Freyd’s conclusion is that however sets are picked for it, there are always two different arrows that get mixed up. [theorem] The trouble again lies in “what counts as the same”. Once many maps have been counted as one, there is no longer a consistent way to see the remaining arrows as maps between sets. Another of the causes is that the size of the spaces is not limited. If only spaces put together from finitely many pieces are used, such sets can be found.
 
-On the other hand, category theory has not got rid of sets either. A category that is not too large can itself be seen as a structure in Bourbaki’s sense: a set made up of all the arrows, together with the operation of “joining”. The difficulty lies in “not too large”. The category made up of all groups has so many arrows that they do not fit into one set, and to talk about it within Bourbaki’s framework, further axioms have to be added. The method that Grothendieck and colleagues later adopted was to assume that there are sets large enough, called universes.
+On the other hand, category theory has not freed itself of sets either. A category that is not too large can itself be seen as a structure in Bourbaki’s sense: a set made up of all the arrows, together with the operation of “joining”. The difficulty lies in “not too large”. The category made up of all groups has so many arrows that they do not fit into one set, and to talk about it within Bourbaki’s framework, further axioms have to be added. The method that Grothendieck and colleagues later adopted was to assume that there are sets large enough, called universes.
 
 So the two ways of writing agree in many places, but they are not equivalent. [judgment] Changing from one to the other brings something new, and it also has a price, which is to alter the foundations. Adopting category theory cannot be counted as a change of wording, and @sec-lockin will take this up again.
 
@@ -132,7 +132,7 @@ So the two ways of writing agree in many places, but they are not equivalent. [j
 
 From 1925 to 1926, two theories that describe the atom appeared at almost the same time. Heisenberg and colleagues used matrices, that is, numbers arranged in a square array, and meant to use only quantities that can be observed. Schrödinger used waves, and what he wrote down was a differential equation. The two ways of writing seemed to have nothing in common, yet the energies they gave for the hydrogen atom were the same.
 
-In the spring of 1926 Schrödinger published an article that explained how Heisenberg’s matrices can be made from his waves, and held that the reverse is possible too[@schrodinger1926]. Since then textbooks have often said that the two theories were proved equivalent in 1926.
+In the spring of 1926 Schrödinger published an article that explained how his own waves can be used to make Heisenberg’s matrices, and held that the reverse is possible too[@schrodinger1926]. Since then textbooks have often said that the two theories were proved equivalent in 1926.
 
 In 1997 the philosopher of science Muller examined the papers of the time again and argued that this account is not accurate[@muller1997]. What the two theories could say at the time was not quite the same: matrix mechanics did not yet have a way to describe what state a system is in at a given moment, and wave mechanics had not yet explained how a system changes over time. Schrödinger made the matrices from the waves, and also claimed that the reverse is equally possible, but Muller holds that this other half was not proved. Only when von Neumann put both sides into one larger framework, in a book of 1932, did the equivalence have an exact meaning. [record]
 
@@ -144,7 +144,7 @@ The first three levels of equivalence ask only whether a translation is possible
 
 Computer science has a familiar example. In the 1930s Turing, Church and others each gave a definition of “computable”, and it was soon proved that these definitions mark out the same range[@turing1936]. [theorem] If memory is not limited, the programming languages in common use today can also all compute the same functions. But nobody concludes from this that it does not matter which language a program is written in. The same thing may be done in ten lines in one language and may need a thousand in another.
 
-Geometry is like this too. Speaking only of points, one can still say “three lines meet in one place”, but this one sentence needs six points, and it also has to say that a seventh point lies on the lines through all three pairs at once. Every sentence can be translated, and every sentence has become longer.
+Geometry is like this too. Speaking only of points, one can still say “three lines meet in one place”, but this one sentence needs six points, and it also has to say that a seventh point lies on the lines through all three pairs at once. Every sentence can be translated, and every sentence that mentions lines becomes longer.
 
 “Can it be reached?” and “How far is it?” are two questions. This chapter has answered the first, and @sec-cost discusses the second.
 
