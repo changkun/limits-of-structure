@@ -26,9 +26,9 @@ The results of a model change with its assumptions. The last column names the as
 
 | Claim | See | Assumption it depends on most |
 |---|---|---|
-| Changing pays only when more than a certain share have changed | @sec-lk-threshold | Each side bears its own cost of translation |
+| Switching pays only when more than a certain share have switched | @sec-lk-threshold | Each side bears its own cost of translation |
 | When everyone deals with everyone, the waiting time grows exponentially with the number of people; when people deal only with neighbors, it hardly grows | @sec-lk-contact | Who deals with whom |
-| The cheaper translation is, the lower the threshold for changing | @sec-lk-threshold | The benefit of the new structure is larger than the cost of learning and does not shrink as translation gets cheaper |
+| The cheaper translation is, the lower the threshold for switching | @sec-lk-threshold | The benefit of the new structure is larger than the cost of learning and does not shrink as translation gets cheaper |
 | Splitting a change into small steps can shorten the wait | @sec-wo-steps | The cost of translation between neighboring steps falls faster than the benefit |
 | With too few people, skill is lost from generation to generation | @sec-to-loss | Everyone learns from the one best person |
 | Groups with less contact find the right answer more often | @sec-wo-coexist | Few people, few data, and very little difference between the two practices |
@@ -40,9 +40,9 @@ The results of a model change with its assumptions. The last column names the as
 |---|---|---|
 | Bourbaki discussed categories, promised a chapter and did not publish one | [Preface](@@ROOT@@en/preface.html) | The minutes are internal documents, and joking in tone |
 | After the licenses were loosened, new people and new topics entered research on the two kinds of mice | @sec-lk-barrier | Only one example; the exact figures come from the working paper of 2009 |
-| After a famous scientist dies, people from outside enter the field | @sec-lk-barrier | Only the life sciences, and only a small number of the most famous |
+| After a star scientist dies, people from outside enter the field | @sec-lk-barrier | Only the life sciences, and only a small number of the most famous |
 | Stellar parallax was solved by better instruments | @sec-to-instruments | The choice of star to measure also depended on ideas |
-| At every step from asm.js to WebAssembly, those who changed first did not lose | @sec-wo-steps | Only one example, and a successful one |
+| At every step from asm.js to WebAssembly, those who switched first did not lose | @sec-wo-steps | Only one example, and a successful one |
 | The deviation of Mercury’s perihelion was finally explained by a new theory | @sec-wo-signals | The same kind of signal had also led people to a planet that does not exist |
 | The Riemann hypothesis has a proof, checked by programs | [Conclusion](@@ROOT@@en/conclusion.html#sec-cl-ai) | People have not yet fully understood it, and it has not been refereed by a journal |
 | Papers that use artificial intelligence cover a narrower range of topics | [Conclusion](@@ROOT@@en/conclusion.html#sec-cl-ai) | A correlation; the cause is not settled |

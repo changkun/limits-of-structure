@@ -44,8 +44,8 @@ The terms are arranged by topic. The names are those common in the literature. â
 | Term | Also called | Meaning | See |
 |---|---|---|---|
 | standstill | stagnation | A field has not adopted a new structure for a long time; says nothing about the cause | @sec-lk-conditions |
-| lock-in | | There is a better structure, people know it is better, and changing together would pay, and yet they have not changed | @sec-lk-conditions |
-| adoption threshold | | Changing pays only if more than this share of the others have changed | @sec-lk-threshold |
+| lock-in | | There is a better structure, people know it is better, and switching together would pay, and yet they have not switched | @sec-lk-conditions |
+| adoption threshold | | Switching pays only if more than this share of the others have switched | @sec-lk-threshold |
 | coordination problem | | A situation in which agreeing with others is itself a benefit | @sec-lk-coordination |
 | natural experiment | | Compares the situation before and after a change that came from outside | @sec-lk-barrier |
 | stellar parallax | | The small shift in the apparent position of a nearby star as the Earth goes around the Sun | @sec-to-instruments |
