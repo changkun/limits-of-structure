@@ -12,7 +12,7 @@ export const VENUS = 0.723; // the radius of Venus's circle, with the Sun's dist
 // Ptolemy fixes the ratio of epicycle to deferent (43 1/6 to 60), not the distances; the
 // nested spheres that were added to his system put the Sun just outside Venus's farthest point.
 export const EPICYCLE = 43.1667 / 60;
-export const DEFERENT = 1 / (1 + EPICYCLE);
+export const DEFERENT = 0.98 / (1 + EPICYCLE);
 
 export function place(system: System, angle: number): Pt {
   const c = Math.cos(angle), s = Math.sin(angle);
