@@ -47,15 +47,17 @@ make deploy   # build from the last commit, check in a browser, publish
 
 ## Layout
 
-- `zh/`: the text, one Markdown file per chapter, ordered by `book.yml`.
-- `refs/book.bib`: the works cited. The field `about` is the note shown under a reference.
+- `zh/`, `en/`: the text of each edition, one Markdown file per chapter at the same path in
+  both, ordered by `book.yml`. A change to one belongs in the other in the same commit.
+- `refs/book.bib`: the works cited. The fields `about` and `about-en` are the note shown
+  under a reference. `en.bib` repeats, under `<key>-en`, the entries that hold Chinese.
 - `src/figures/`: the figures, one TypeScript module each, rendered to SVG at build time.
   `src/sim/` holds the arithmetic behind them, tested in `test/`.
 - `src/cover.ts`, `src/styles/`, `src/hooks.ts`: the cover, the styles this book adds, and
   the points where the build calls into the book.
 - `tools/`: `check_text.py` (wording and leftovers the build does not catch), `lastline.ts`
-  (no wrapped block ends in a line of one character) and `bib.py` (collects the cited
-  entries into `refs/book.bib`).
+  (no wrapped block ends in a line of one character) and `parity.py` (a page and its
+  translation agree in headings, references, citations, formulas and tables).
 
 ## License
 
