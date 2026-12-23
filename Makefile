@@ -40,15 +40,23 @@ snapshot: node_modules
 site: snapshot
 	cd $(SNAPSHOT) && $(BOOKKIT) build --out $(CURDIR)/_site
 
+# The parts of the check that need the built pages do not depend on one another.
 check: test site
+	$(MAKE) -j3 check-shots check-sweep check-bounce check-lines check-text
+
+check-shots:
 	$(BOOKKIT) shots --all
+check-sweep:
 	$(BOOKKIT) sweep $(foreach l,$(LANGS),$(l)/index.html $(l)/stagnation/06-lockin.html) --base $(BASE)
+check-bounce:
 	$(BOOKKIT) bounce zh/stagnation/06-lockin.html --base $(BASE)
+check-lines:
 	node tools/lastline.ts
+check-text:
 	python3 tools/check_text.py _site
 
 deploy: check
 	rsync -az --delete _site/ $(HOST):$(DEST)
 	@echo "published to https://changkun.de/limits-of-structure/"
 
-.PHONY: dev build test og snapshot site check deploy
+.PHONY: dev build test og snapshot site check check-shots check-sweep check-bounce check-lines check-text deploy
