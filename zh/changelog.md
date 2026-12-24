@@ -3,9 +3,9 @@ status: done
 ---
 # 更新记录 {#sec-changelog .unnumbered}
 
-## 2026 年 12 月 24 日：英文书名和网址 {#v-title .unnumbered}
+## 2026 年 12 月 24 日：英文书名、副标题和网址 {#v-title .unnumbered}
 
-英文书名改为 *Structural Limits*，原来是 *The Limits of Structure*。中文书名和正文都没有变。网址改为 https://changkun.de/structural-limits/ ，旧网址不再使用。
+英文书名改为 *Structural Limits*，原来是 *The Limits of Structure*。中文副标题改为“知识为何没有锁死”，原来是“知识的停滞与突破”；英文副标题也换了。中文书名和正文都没有变。网址改为 https://changkun.de/structural-limits/ ，旧网址不再使用。
 
 ## 2026 年 12 月 24 日：第二版 {#v-second .unnumbered}
 

@@ -5,7 +5,7 @@ status: done
 <div class="cover-top">
 <div class="book-cover bc-light" role="img" aria-label="Cover of Structural Limits by Changkun Ou. The lower half is a regular triangular lattice, the upper half a square lattice turned by a small angle, and a few green bonds cross the uneven boundary between them.">
 <img src="@@ROOT@@assets/cover-art.svg" alt="" width="400" height="600">
-<div class="bc-text" aria-hidden="true"><span class="bc-author">Changkun Ou</span><span class="bc-title">Structural Limits</span><span class="bc-sub">How Knowledge Stalls and Moves On</span></div>
+<div class="bc-text" aria-hidden="true"><span class="bc-author">Changkun Ou</span><span class="bc-title">Structural Limits</span><span class="bc-sub">Why Knowledge Has Not Come to Rest</span></div>
 </div>
 <div class="cover-text">
 

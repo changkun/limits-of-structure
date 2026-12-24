@@ -3,9 +3,9 @@ status: done
 ---
 # Changelog {#sec-changelog .unnumbered}
 
-## December 24, 2026: new title and address {#v-title .unnumbered}
+## December 24, 2026: new title, subtitles and address {#v-title .unnumbered}
 
-The English title is now *Structural Limits*. It used to be *The Limits of Structure*. The Chinese title and the text are unchanged. The book has moved to https://changkun.de/structural-limits/, and the old address no longer works.
+The English title is now *Structural Limits*. It used to be *The Limits of Structure*. The English subtitle is now *Why Knowledge Has Not Come to Rest* and used to be *How Knowledge Stalls and Moves On*. The subtitle of the Chinese edition has changed as well, to the question of the conclusion. The Chinese title and the text are unchanged. The book has moved to https://changkun.de/structural-limits/, and the old address no longer works.
 
 ## December 24, 2026: second edition {#v-second .unnumbered}
 

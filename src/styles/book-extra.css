@@ -4,6 +4,8 @@
 .cover-top { margin-bottom: 1.6em; }
 /* The cover's subtitle keeps to one line, above the drawing. */
 .bc-sub { max-width: none !important; white-space: nowrap; }
+/* The English one is a little smaller, so that it ends with the title above it. */
+:lang(en) .bc-sub { font-size: 4.45cqw; }
 
 /* On a phone the engine lets the name of a figure's control wrap; beside a menu it is one
    word or two and stays whole. */

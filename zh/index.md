@@ -5,7 +5,7 @@ status: done
 <div class="cover-top">
 <div class="book-cover bc-light" role="img" aria-label="《结构的限度》封面，作者欧长坤。下半部分是整齐的三角形晶格，上半部分是稍稍转过一个角度的方形晶格，几条绿色的键跨过两者之间参差的边界。">
 <img src="@@ROOT@@assets/cover-art.svg" alt="" width="400" height="600">
-<div class="bc-text" aria-hidden="true"><span class="bc-author">欧长坤</span><span class="bc-title">结构的限度</span><span class="bc-sub">知识的停滞与突破</span></div>
+<div class="bc-text" aria-hidden="true"><span class="bc-author">欧长坤</span><span class="bc-title">结构的限度</span><span class="bc-sub">知识为何没有锁死</span></div>
 </div>
 <div class="cover-text">
 

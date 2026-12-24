@@ -47,7 +47,7 @@ export default defineBook({
     accent: "#1f6f4a", "accent-ink": "#17573a", "accent-soft": "#e7f2ec",
     dark: { accent: "#74c79c", "accent-ink": "#9bdab9", "accent-soft": "#183326" },
   },
-  ogCss: { en: ".bc-sub { max-width: none; white-space: nowrap; }" }, // one line, above the drawing
+  ogCss: { en: ".bc-sub { max-width: none; white-space: nowrap; font-size: 15px; }" }, // one line, as wide as the title
   header: { logo: "src/styles/logo.svg", repo: false },
   footer: {
     author: { name: "欧长坤", url: "https://changkun.de" },
