@@ -13,7 +13,7 @@ status: done
 
 Every field has a structure of its own: the things it talks about, the methods it allows, and what it counts as the same. A structure lets people see clearly, and it also limits what they can see. The longer they stay in it, the harder it is to leave.
 
-So why has human knowledge not come to rest inside one structure? This book begins with Bourbaki and category theory, and answers the question with examples from mathematics, logic, the history of science and economics: when two structures are the same, why one takes more effort than another, why better structures often go unused, and how a standstill ends. It needs some university mathematics, and no logic or category theory.
+So why has human knowledge not come to rest inside one structure? This book begins with Bourbaki and category theory, and answers the question with examples from mathematics, logic, the history of science and economics: when two structures are the same, why one takes more effort than another, why better structures often go unused, and how a standstill ends. It needs some university mathematics. The logic, the theory of computation and the category theory that it uses are explained from the beginning in Chapter 0.
 
 <!--UPDATED-->
 

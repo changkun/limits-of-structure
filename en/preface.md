@@ -59,16 +59,18 @@ On a question this large it is easy to write in such a way that nothing could pr
 
 For example, Gödel’s theorem is a theorem, and it is about formal systems. “Physics has stalled because of Gödel’s theorem” is a judgment, and in this book’s view it does not hold.
 
-Three kinds of facts would overturn the book’s answer. The conclusion goes through them one by one.
+Four kinds of facts would overturn the book’s answer. The conclusion goes through them one by one.
 
 ## What the chapters cover {#sec-pre-map}
 
 The first part compares structures. @sec-structure explains how three things settle a structure. @sec-equivalence asks when two structures are the same one. @sec-cost asks whether, if they are the same, it still matters which is used. It does, because the effort can differ enormously, and what decides this is the cost of translating from one to the other.
 
-The second part looks for the causes of a standstill. @sec-limits separates three reasons why a result does not come: it cannot be proved, it cannot be defined, or it is hard to find. @sec-tools shows that whether people can see a new structure also depends on their memory and the tools at hand. @sec-lockin asks why people who have seen it still do not change.
+The second part looks for the causes of a standstill. @sec-limits separates three reasons why a result does not come: it cannot be proved, it cannot be defined, or it is hard to find. It also proves that there are only three cases of adding axioms or words to a theory, and that each case deals mainly with one of the three reasons. This chapter is the hinge of the whole book, and several later chapters come back to it. @sec-tools shows that whether people can see a new structure also depends on their memory and the tools at hand. @sec-lockin asks why people who have seen it still do not change.
 
-The third part is about how a standstill ends and what is left afterwards. @sec-waysout describes four ways, and @sec-inheritance asks which structures can be handed down from one generation to the next. The conclusion returns to the opening question, and puts the same question to artificial intelligence.
+The third part is about how a standstill ends and what is left afterwards. @sec-waysout describes four ways, and @sec-inheritance asks which structures can be handed down from one generation to the next. It also explains when it is reliable to divide a piece of work into segments, and how many people a piece of knowledge must be passed on to each time if it is not to be lost after many generations. The conclusion returns to the opening question, and puts the same question to artificial intelligence.
 
 The story of Bourbaki and category theory runs through the whole book, and each chapter uses a part of it.
 
-Reading this book takes about a first year of university mathematics, and no logic or category theory. Each chapter ends with sections marked “Side topic”. They go deeper, and skipping them does not affect what follows. The exact conditions of the theorems are in [Appendix B](@@ROOT@@en/appendix/b-theorems.html).
+Reading this book takes about a first year of university mathematics. No logic or category theory has to be studied beforehand. All the groundwork that is needed is explained from the beginning in @sec-basics, and each section there has one small problem that is worked out in full. Readers who have studied these things can skip that chapter. Readers who have not can read it first, or look things up when they are needed.
+
+Each chapter ends with sections marked “Side topic”. They go deeper, and skipping them does not affect what follows. The exact conditions of the theorems are in [Appendix B](@@ROOT@@en/appendix/b-theorems.html), and the derivations of a few key results are written out in [Appendix F](@@ROOT@@en/appendix/f-proofs.html).
