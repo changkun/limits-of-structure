@@ -26,7 +26,7 @@ type P = { t: number; k: number };
 const n1 = (v: number) => String(Math.round(v * 100) / 100);
 const sentence = (p: P, lang: Lang) => {
   const L = labels[lang], v = threshold(1, p.t, p.k);
-  return (v <= 0 ? L.alone : L.line).replace("{t}", n1(p.t)).replace("{k}", p.k ? L.learn.replace("{k}", n1(p.k)) : "").replace("{p}", String(Math.round(v * 1000) / 10));
+  return (v < 0 ? L.alone : L.line).replace("{t}", n1(p.t)).replace("{k}", p.k ? L.learn.replace("{k}", n1(p.k)) : "").replace("{p}", String(Math.round(v * 1000) / 10));
 };
 
 function render(st: State<P>, lang: Lang): string {

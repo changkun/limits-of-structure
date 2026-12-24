@@ -60,7 +60,7 @@ export default defineFigure({
   title: { en: "An answer handed down", zh: "一个答案一代代传下去" },
   labels,
   params: {
-    e: { kind: "range", label: { en: "Chance of an error in one telling", zh: "每次传错的机会" }, min: 0, max: 40, default: 10, step: 1, unit: { en: "%", zh: "%" } },
+    e: { kind: "range", label: { en: "Chance of an error in one telling", zh: "每次传错的机会" }, min: 1, max: 40, default: 10, step: 1, unit: { en: "%", zh: "%" } },
   },
   render: (st, lang) => render(st as State<P>, lang),
   describe: (st, lang) => sentence((st as State<P>).p, lang),

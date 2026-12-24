@@ -29,7 +29,7 @@ const say2 = (v: number, lang: Lang) => {
 };
 const sentence = (p: P, lang: Lang) => {
   const L = labels[lang], h = stepThreshold(p.m, T, p.shape);
-  return (p.m === 1 ? L.one : h <= 0 ? L.free : L.line).replace("{m}", String(p.m)).replace("{p}", String(Math.round(h * 1000) / 10)).replace("{w}", say2(wait(p.m, p.shape), lang));
+  return (p.m === 1 ? L.one : h < 0 ? L.free : L.line).replace("{m}", String(p.m)).replace("{p}", String(Math.round(h * 1000) / 10)).replace("{w}", say2(wait(p.m, p.shape), lang));
 };
 const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 const power = (v: number) => (v === 0 ? "1" : v === 1 ? "10" : `10${[...String(Math.round(v))].map((d) => SUP[+d]).join("")}`);
