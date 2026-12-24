@@ -12,21 +12,23 @@ itself and then did not adopt category theory, the better language that some of 
 members helped to create. With examples from mathematics, logic, the history of science and
 economics it asks when two structures are the same, why equal ones differ in effort, why
 better ones often go unused, and how a standstill has ended. It needs some university
-mathematics and no logic or category theory.
+mathematics; chapter 0 covers the logic, computability and category theory it uses.
 
 Published at https://changkun.de/limits-of-structure/. The Chinese edition is the original.
 
 ## Structure
 
-A preface, eight chapters in three parts, a conclusion and five appendices. A section marked
-as a side topic in its title can be skipped.
+A preface, a chapter 0 with the groundwork, eight chapters in three parts, a conclusion and
+six appendices. A section marked as a side topic in its title can be skipped, and so can
+chapter 0 by readers who know the material.
 
 | Part | Chapters |
 |---|---|
+| Groundwork | 0 Sets, proof, computation and arrows |
 | Comparing structures | 1 What a structure is, 2 Equivalence, 3 Cost |
 | Why knowledge stands still | 4 Limits, 5 Cognition and tools, 6 Lock-in |
 | Breaking out and passing on | 7 Four ways out, 8 What survives |
-| Appendices | A Terms, B Theorems, C Models, D Kinds of claim, E Researchers |
+| Appendices | A Terms, B Theorems, C Models, D Kinds of claim, E Researchers, F Derivations |
 
 Each main claim carries a mark that says what kind it is: a theorem, the result of a model,
 a historical fact, or the author's judgment.
