@@ -1,3 +1,17 @@
+@article{abramsky2011,
+  author  = {Abramsky, Samson and Brandenburger, Adam},
+  title   = {The Sheaf-Theoretic Structure of Non-Locality and Contextuality},
+  journal = {New Journal of Physics},
+  volume  = {13},
+  number  = {11},
+  pages   = {113036},
+  year    = {2011},
+  doi     = {10.1088/1367-2630/13/11/113036},
+  url     = {https://arxiv.org/abs/1102.0264},
+  about   = {把贝尔定理写成这样一句话：量子力学的预测处处局部一致，却没有一个总的分布。正文里的 3.25 由这一篇的概率表得出。},
+  about-en     = {Puts Bell’s theorem in one sentence: the predictions of quantum mechanics are locally consistent everywhere, and yet no single overall distribution exists. The table of probabilities behind the figure 3.25 is from this paper.}
+}
+
 @article{ackermann1937,
   author = {Ackermann, Wilhelm},
   title = {Die {Widerspruchsfreiheit} der allgemeinen {Mengenlehre}},
@@ -6,6 +20,19 @@
   doi = {10.1007/BF01594179},
   about = {用二进制把每个自然数看作一个有限集合。做法经 Kaye 与 Wong 的论文转述。},
   about-en     = {Uses binary notation to read every natural number as a finite set. The method is described here after the paper by Kaye and Wong.}
+}
+
+@article{alekhnovich2004,
+  author  = {Alekhnovich, Michael},
+  title   = {Mutilated Chessboard Problem Is Exponentially Hard for Resolution},
+  journal = {Theoretical Computer Science},
+  volume  = {310},
+  number  = {1--3},
+  pages   = {513--525},
+  year    = {2004},
+  doi     = {10.1016/S0304-3975(03)00395-5},
+  about   = {独立证明了残缺棋盘对归结法是指数难的，得到的下界比 Dantchev 与 Riis 的弱一些。},
+  about-en     = {An independent proof that the mutilated chessboard is exponentially hard for resolution, with a somewhat weaker bound than that of Dantchev and Riis.}
 }
 
 @misc{alpoge2026,
@@ -57,6 +84,30 @@
   doi     = {10.1145/3409472},
   about   = {即使短证明存在，要找到一个差不多短的，在归结法里也是难题（除非 P 等于 NP）。},
   about-en     = {Even when a short proof exists, finding one that is nearly as short is hard for resolution (unless P equals NP).}
+}
+
+@incollection{atserias2023,
+  author    = {Atserias, Albert and Kolaitis, Phokion G.},
+  title     = {Consistency, Acyclicity, and Positive Semirings},
+  booktitle = {{Samson Abramsky} on Logic and Structure in Computer Science and Beyond},
+  series    = {Outstanding Contributions to Logic},
+  publisher = {Springer},
+  pages     = {623--668},
+  year      = {2023},
+  doi       = {10.1007/978-3-031-24117-8_17},
+  url       = {https://arxiv.org/abs/2009.09488},
+  about     = {把概率分布和数据表的两个结论合成一个定理，并且证明两边的条件是同一个。关于“不成环”的说法和例子取自这一篇的预印本。},
+  about-en     = {Joins the results on probability distributions and on data tables into one theorem, and proves that the condition is the same on both sides. The account of “not forming a cycle” follows the preprint.}
+}
+
+@article{avigad2003,
+  author  = {Avigad, Jeremy},
+  title   = {Eliminating Definitions and {Skolem} Functions in First-Order Logic},
+  journal = {ACM Transactions on Computational Logic},
+  volume  = {4}, number = {3}, pages = {402--415}, year = {2003},
+  doi     = {10.1145/772062.772068},
+  about   = {证明在通常的一阶理论里，去掉定义只会使证明按多项式变长。本书用它说明，单靠定义省不下太多。},
+  about-en     = {Proves that in ordinary first-order theories, removing definitions lengthens a proof by at most a polynomial. The book uses it to show that definitions alone do not save very much.}
 }
 
 @article{avigad2024,
@@ -114,6 +165,29 @@
   about-en     = {Explains in what sense a geometry of points alone and a geometry of lines alone are equally correct.}
 }
 
+@misc{bbchallenge2025,
+  author  = {{The bbchallenge Collaboration}},
+  title   = {Determination of the Fifth Busy Beaver Value},
+  year    = {2025},
+  howpublished = {arXiv:2509.12337},
+  url     = {https://arxiv.org/abs/2509.12337},
+  about   = {证明五个状态、两种符号的图灵机如果会停，至多走 47,176,870 步。证明用证明助手 Coq 写成并检查过。这里引用的是预印本。},
+  about-en     = {Proves that a Turing machine with five states and two symbols, if it stops at all, stops within 47,176,870 steps. The proof was written and checked in the proof assistant Coq. The preprint is cited.}
+}
+
+@article{beeri1983,
+  author  = {Beeri, Catriel and Fagin, Ronald and Maier, David and Yannakakis, Mihalis},
+  title   = {On the Desirability of Acyclic Database Schemes},
+  journal = {Journal of the ACM},
+  volume  = {30},
+  number  = {3},
+  pages   = {479--513},
+  year    = {1983},
+  doi     = {10.1145/2402.322389},
+  about   = {几张数据表两两一致时，什么时候一定合得成一张大表。条件是各表共用的列不成环，文中给出这个条件的许多种等价说法。},
+  about-en     = {When do data tables that agree in pairs always fit into one large table? The condition is that the shared columns form no cycle, and the paper gives many equivalent ways to say so.}
+}
+
 @article{beltrami1868a,
   author  = {Beltrami, Eugenio},
   title   = {Saggio di interpretazione della geometria non-euclidea},
@@ -146,6 +220,16 @@
   about-en     = {Two children learn two ways of building numbers from sets and argue about whether 3 belongs to 17. The author uses this to show that numbers are not sets.}
 }
 
+@article{bergin1996,
+  author  = {Bergin, James and Lipman, Barton L.},
+  title   = {Evolution with State-Dependent Mutations},
+  journal = {Econometrica},
+  year    = {1996}, volume = {64}, number = {4}, pages = {943--956},
+  doi     = {10.2307/2171851},
+  about   = {证明：偶然改换的机会如果可以随局面任意设定，凡是没有偶然时停得住的局面，都可以被选为长期胜出的一个。所以结论取决于对这些机会的假设。},
+  about-en     = {Proves that if the chance of a random switch may depend freely on the state, every state that persists without chance can be made the one that wins in the long run. The outcome depends on what is assumed about these chances.}
+}
+
 @article{bessel1838,
   author  = {Bessel, Friedrich Wilhelm},
   title   = {Bestimmung der Entfernung des 61sten Sterns des {Schwans}},
@@ -154,6 +238,16 @@
   doi     = {10.1002/asna.18390160502},
   about   = {第一个被普遍接受的恒星视差，对象是天鹅座 61 星。论文写于 1838 年，出版社的记录把这一卷记在 1839 年。},
   about-en     = {The first stellar parallax to be generally accepted, for the star 61 Cygni. The paper was written in 1838; the publisher’s records date the volume 1839.}
+}
+
+@article{beth1953,
+  author  = {Beth, Evert W.},
+  title   = {On {Padoa}'s Method in the Theory of Definition},
+  journal = {Indagationes Mathematicae (Proceedings)},
+  volume  = {56}, pages = {330--339}, year = {1953},
+  doi     = {10.1016/S1385-7258(53)50042-3},
+  about   = {证明了一阶理论里，一个词如果在每个模型中都被其余的词完全确定，就一定能用其余的词明确写出来。本书用它说明，不能定义的新词总会带来旧词汇看不见的区别。},
+  about-en     = {Proves that in a first-order theory, a word that is fixed in every model by the other words can always be written out in terms of them. The book uses it to show that a new word that cannot be defined always brings a difference the old vocabulary cannot see.}
 }
 
 @incollection{blass1984,
@@ -165,6 +259,19 @@
   doi = {10.1090/conm/031/763890},
   about        = {证明“每个向量空间都有一组基”可以推出选择公理。},
   about-en     = {Proves that “every vector space has a basis” implies the axiom of choice.}
+}
+
+@article{bleher1995,
+  author  = {Bleher, P. M. and Ruiz, J. and Zagrebnov, V. A.},
+  title   = {On the Purity of the Limiting {Gibbs} State for the {Ising} Model on the {Bethe} Lattice},
+  journal = {Journal of Statistical Physics},
+  volume  = {79},
+  number  = {1--2},
+  pages   = {473--482},
+  year    = {1995},
+  doi     = {10.1007/BF02179399},
+  about   = {每人传给同样多的人时，门槛的完整证明。原文用物理学里磁体模型的语言写成。},
+  about-en     = {The complete proof of the threshold when everyone passes the answer to the same number of people. The paper is written in the language of models of magnets.}
 }
 
 @article{bloom2020,
@@ -441,6 +548,16 @@
   about-en     = {A review which holds that people keep about four chunks in mind on average when they cannot rehearse or regroup them.}
 }
 
+@article{craig1957,
+  author  = {Craig, William},
+  title   = {Three Uses of the {Herbrand}-{Gentzen} Theorem in Relating Model Theory and Proof Theory},
+  journal = {Journal of Symbolic Logic},
+  volume  = {22}, number = {3}, pages = {269--285}, year = {1957},
+  doi     = {10.2307/2963594},
+  about   = {给出插值定理：一句话推出另一句话时，中间总有一句只用两边共同词汇的话。本书用它说明，两套理论相撞时，冲突总能在共同的词汇里说出来。},
+  about-en     = {The interpolation theorem: when one sentence follows from another, there is always a sentence in between that uses only the words they share. The book uses it to show that a clash between two theories can always be stated in their shared words.}
+}
+
 @misc{dagenh,
   title  = {{Dagen H}},
   author = {{Wikipedia contributors}},
@@ -448,6 +565,17 @@
   url    = {https://en.wikipedia.org/wiki/Dagen_H},
   about  = {1967 年瑞典改为靠右行驶的经过和前后的事故数字。},
   about-en     = {Sweden’s change to driving on the right in 1967, with accident figures from before and after.}
+}
+
+@inproceedings{dantchev2001,
+  author    = {Dantchev, Stefan and Riis, Søren},
+  title     = {“Planar” Tautologies Hard for Resolution},
+  booktitle = {Proceedings of the 42nd IEEE Symposium on Foundations of Computer Science},
+  pages     = {220--229},
+  year      = {2001},
+  doi       = {10.1109/SFCS.2001.959896},
+  about     = {证明了用归结法证明残缺棋盘铺不满，长度必须随边长指数增长。这回答了 McCarthy 在 1964 年提出的猜想。},
+  about-en     = {Proves that a resolution proof that the mutilated chessboard cannot be covered must grow exponentially with the side of the board. This answers a conjecture McCarthy made in 1964.}
 }
 
 @article{david1985,
@@ -553,6 +681,27 @@
   about-en     = {Proves that two different set theories containing ZF have no pair of translations that lead back to the start in both directions.}
 }
 
+@article{enayat2020,
+  author  = {Enayat, Ali and Łełyk, Mateusz and Wcisło, Bartosz},
+  title   = {Truth and Feasible Reducibility},
+  journal = {Journal of Symbolic Logic},
+  volume  = {85}, number = {1}, pages = {367--421}, year = {2020},
+  doi     = {10.1017/jsl.2019.24},
+  url     = {https://arxiv.org/abs/1902.00392},
+  about   = {证明给算术加上一个“真”的词以后，算术定理不增加，证明也短不了太多。引言里说明，再加一条归纳，证明就能大大缩短。页码依据 arXiv 版。},
+  about-en     = {Proves that after a word “true” is added to arithmetic there are no new theorems of arithmetic, and proofs do not become much shorter either. The introduction explains that with one more rule of induction proofs can become far shorter. Page numbers follow the arXiv version.}
+}
+
+@misc{enayat2025,
+  author  = {Enayat, Ali},
+  title   = {The {Mostowski} Bridge},
+  year    = {2025},
+  howpublished = {arXiv:2505.23998},
+  url     = {https://arxiv.org/abs/2505.23998},
+  about   = {关于类理论与 ZF 的综述和新结果，讲清楚谁证明了类理论不增加关于集合的定理。本书关于归属的说法来自这份预印本。},
+  about-en     = {A survey with new results on class theory and ZF, which makes clear who proved that class theory adds no theorem about sets. The attributions in the book come from this preprint.}
+}
+
 @article{ethiraj2004,
   author  = {Ethiraj, Sendil K. and Levinthal, Daniel},
   title   = {Modularity and Innovation in Complex Systems},
@@ -564,6 +713,20 @@
   doi     = {10.1287/mnsc.1030.0145},
   about   = {用模拟研究一个系统应该拆成多细的模块。},
   about-en     = {A simulation of how finely a system should be split into modules.}
+}
+
+@article{evans2000,
+  author  = {Evans, William and Kenyon, Claire and Peres, Yuval and Schulman, Leonard J.},
+  title   = {Broadcasting on Trees and the {Ising} Model},
+  journal = {The Annals of Applied Probability},
+  volume  = {10},
+  number  = {2},
+  pages   = {410--433},
+  year    = {2000},
+  doi     = {10.1214/aoap/1019487349},
+  url     = {https://users.cms.caltech.edu/~schulman/Papers/evansKPS00Ising.pdf},
+  about   = {一个是或否的答案一代代传下去，每次都可能传错。无穷代以后还能不能看出最初的答案，有一条准确的门槛。},
+  about-en     = {An answer of yes or no is handed down through the generations, with a chance of error each time. There is an exact threshold for whether the first answer can still be read off after infinitely many generations.}
 }
 
 @article{everettmadora2012,
@@ -594,6 +757,16 @@
   doi     = {10.2307/2964649},
   about   = {证明了每一步加上更强的原理时，每个为真的算术句子都有一条路线能证明它。},
   about-en     = {Proves that when a stronger principle is added at each step, every true sentence of arithmetic can be proved along some path.}
+}
+
+@article{fischer2014,
+  author  = {Fischer, Martin},
+  title   = {Truth and Speed-Up},
+  journal = {The Review of Symbolic Logic},
+  volume  = {7}, number = {2}, pages = {319--340}, year = {2014},
+  doi     = {10.1017/S1755020314000070},
+  about   = {比较加上“真”这个词以前和以后证明的长短，发现有的加法能使证明大大缩短。本书经 Enayat 等人 2020 年的论文引用。},
+  about-en     = {Compares the lengths of proofs before and after a word “true” is added, and finds that some additions shorten proofs greatly. Cited in this book by way of the paper by Enayat and coauthors of 2020.}
 }
 
 @article{fortunato2018,
@@ -651,6 +824,18 @@
   about-en     = {Proves that a category commonly used in the study of shape cannot be seen as sets with maps between them. The reprint of 2004 can be read for free.}
 }
 
+@incollection{friedman1978,
+  author  = {Friedman, Harvey},
+  title   = {Classically and Intuitionistically Provably Recursive Functions},
+  booktitle = {Higher Set Theory},
+  series  = {Lecture Notes in Mathematics},
+  publisher = {Springer}, address = {Berlin},
+  pages   = {21--27}, year = {1978},
+  doi     = {10.1007/BFb0103100},
+  about   = {用一个很短的翻译证明，经典算术和直觉主义算术证明同样的“对每个 x 有一个 y”的可验算命题。},
+  about-en     = {A very short translation shows that classical and intuitionistic arithmetic prove the same checkable statements of the form “for every x there is a y”.}
+}
+
 @article{galasso2015,
   author  = {Galasso, Alberto and Schankerman, Mark},
   title   = {Patents and Cumulative Innovation: Causal Evidence from the Courts},
@@ -679,6 +864,16 @@
   url          = {https://github.com/changkun/goalless-agents},
   about        = {36 个模型在没有目标的情况下自由写程序，一共 755 次运行，全部记录公开。多数设置只运行五次，数字只能说明倾向。},
   about-en     = {36 models wrote programs freely with no goal, 755 runs in all, with every record public. Most settings were run only five times, so the figures show a tendency and no more.}
+}
+
+@article{godel1930,
+  author  = {Gödel, Kurt},
+  title   = {Die {Vollständigkeit} der {Axiome} des logischen {Funktionenkalküls}},
+  journal = {Monatshefte für Mathematik und Physik},
+  volume  = {37}, number = {1}, pages = {349--360}, year = {1930},
+  doi     = {10.1007/BF01696781},
+  about   = {证明一阶逻辑的推理规则够用：在所有结构里都成立的句子，都能被证明。},
+  about-en     = {Proves that the rules of inference of first-order logic are enough: every sentence that holds in all structures can be proved.}
 }
 
 @article{godel1931,
@@ -710,6 +905,16 @@
   about-en     = {An announcement of two pages: if the other axioms of set theory do not contradict themselves, adding the axiom of choice and the generalized continuum hypothesis brings no contradiction either.}
 }
 
+@article{gold1965,
+  author  = {Gold, E. Mark},
+  title   = {Limiting Recursion},
+  journal = {Journal of Symbolic Logic},
+  volume  = {30}, number = {1}, pages = {28--48}, year = {1965},
+  doi     = {10.2307/2270580},
+  about   = {与 Putnam 的论文登在同一期。一个程序不断给出猜测，从某一步起猜测都正确而且不再变，就算“在极限中解决”了问题。},
+  about-en     = {Appeared in the same issue as Putnam’s paper. A program keeps making guesses; if from some step on the guesses are right and no longer change, it has decided the question “in the limit”.}
+}
+
 @misc{gold2001,
   author = {Gold, Bonnie},
   title  = {Review of Where Mathematics Comes From},
@@ -728,6 +933,17 @@
   doi     = {10.1126/science.1094492},
   about   = {对皮拉罕人数数能力的第一次实验，七人参加，三个以上就不准。},
   about-en     = {The first experiment on how well Pirahã speakers count. Seven took part, and they were unreliable above three.}
+}
+
+@article{griffiths2007,
+  author  = {Griffiths, Thomas L. and Kalish, Michael L.},
+  title   = {Language Evolution by Iterated Learning with {Bayesian} Agents},
+  journal = {Cognitive Science},
+  year    = {2007}, volume = {31}, number = {3}, pages = {441--480},
+  doi     = {10.1080/15326900701326576},
+  url     = {https://cocosci.princeton.edu/tom/papers/iteratedcogsci.pdf},
+  about   = {语言一代传一代，如果每一代都按贝叶斯规则推断并随机选取，长期出现的比例恰好等于学习者原有的偏好，与起点无关。},
+  about-en     = {Language is handed on from generation to generation. If each generation infers by Bayes’ rule and picks at random, the shares in the long run equal the learners’ prior preferences and do not depend on the starting point.}
 }
 
 @incollection{grunwald2008,
@@ -880,6 +1096,29 @@
   about-en     = {Examined more than 7,800 retracted papers in biomedicine. Of the citations made after retraction, only 5.4% mention it. Errors do not disappear by themselves.}
 }
 
+@article{ibelings2007,
+  author  = {Ibelings, Bas W. and Portielje, Rob and Lammens, Eddy H. R. R. and Noordhuis, Ruurd and van den Berg, Marcel S. and Joosse, Willemien and Meijer, Marie Louise},
+  title   = {Resilience of Alternative Stable States during the Recovery of Shallow Lakes from Eutrophication: {Lake Veluwe} as a Case Study},
+  journal = {Ecosystems},
+  year    = {2007}, volume = {10}, number = {1}, pages = {4--16},
+  doi     = {10.1007/s10021-006-9009-4},
+  url     = {https://www.dora.lib4ri.ch/eawag/dload/eawag:5483/PDF/view},
+  about   = {荷兰一个浅湖三十年的记录。水草在总磷超过每升 0.20 毫克以后消失，降到 0.10 毫克以下才回来。},
+  about-en     = {Thirty years of records of a shallow lake in the Netherlands. The water plants disappeared when total phosphorus passed 0.20 milligrams per liter, and came back only when it fell below 0.10.}
+}
+
+@inproceedings{immorlica2007,
+  author    = {Immorlica, Nicole and Kleinberg, Jon and Mahdian, Mohammad and Wexler, Tom},
+  title     = {The Role of Compatibility in the Diffusion of Technologies through Social Networks},
+  booktitle = {Proceedings of the 8th {ACM} Conference on Electronic Commerce},
+  year      = {2007}, pages = {75--83},
+  publisher = {ACM},
+  doi       = {10.1145/1250910.1250923},
+  url       = {https://www.cs.cornell.edu/info/people/kleinber/ec07-compat.pdf},
+  about     = {允许人们付一笔代价，同时使用两种技术。这笔代价很高或很低时，更好的新技术都能传开；处在中间一段时，反而会被挡住。},
+  about-en     = {People may pay a cost to use two technologies at once. If the cost is very high or very low, a better new technology spreads; if it lies in a range in between, the new technology is blocked.}
+}
+
 @misc{itpeval2026,
   author       = {Wu, Jiayi and George, Robert Joseph and Anandkumar, Anima},
   title        = {{ITPEval}: Benchmarking Formal Translation Across Interactive Theorem Provers},
@@ -898,6 +1137,29 @@
   url    = {https://arxiv.org/abs/2111.11238},
   about  = {讲爱因斯坦怎样算出每世纪 43 角秒，附 1915 年论文的英译。},
   about-en     = {How Einstein arrived at 43 arcseconds per century, with an English translation of his paper of 1915.}
+}
+
+@article{jeroslow1975,
+  author  = {Jeroslow, R. G.},
+  title   = {Experimental Logics and {Δ⁰₂}-Theories},
+  journal = {Journal of Philosophical Logic},
+  volume  = {4}, number = {3}, pages = {253--267}, year = {1975},
+  doi     = {10.1007/BF00262039},
+  about   = {提出“实验逻辑”，用来描述会随时间增减公理的系统。证明这样的系统只要相容、包含算术并且最终不再摇摆，就必定漏掉某一句形如“对所有自然数都成立”的真话。},
+  about-en     = {Introduces “experimental logics”, which describe systems whose axioms come and go over time. Proves that such a system, if it is consistent, contains arithmetic and settles in the end, must miss some true sentence of the form “it holds for every natural number”.}
+}
+
+@incollection{kalton2005,
+  author    = {Kalton, Graham and Brick, J. Michael and Lê, Thanh},
+  title     = {Estimating Components of Design Effects for Use in Sample Design},
+  booktitle = {Household Sample Surveys in Developing and Transition Countries},
+  publisher = {United Nations},
+  address   = {New York},
+  year      = {2005},
+  note      = {Chapter VI},
+  url       = {https://unstats.un.org/Unsd/hhsurveys/pdf/Chapter_6.pdf},
+  about     = {抽样调查手册的一章。同一群里的人彼此相像时，多问几个人得不到同样多的消息；文中给出怎样折算成独立的人数。},
+  about-en     = {A chapter of a handbook on sample surveys. When the people in a group resemble one another, asking more of them does not bring as much more information; the chapter shows how to convert the number into independent people.}
 }
 
 @article{kan1958,
@@ -920,6 +1182,31 @@
   about-en     = {Shows that in a coordination problem with a finite number of people who sometimes choose at random, the less risky practice is selected in the long run.}
 }
 
+@book{kant1787,
+  author    = {Kant, Immanuel},
+  title     = {{Kritik der reinen Vernunft}},
+  edition   = {2},
+  publisher = {Hartknoch},
+  address   = {Riga},
+  year      = {1787},
+  url       = {https://www.gutenberg.org/ebooks/6343},
+  about     = {第二版序言里说，逻辑从亚里士多德以来没有后退一步，也没有能够前进一步，看来已经完成。九十二年后弗雷格重写了逻辑。},
+  about-en     = {The preface to the second edition says that since Aristotle, logic has not taken a step back nor been able to take one forward, and seems to be complete. Ninety-two years later Frege rewrote it.}
+}
+
+@article{kaplansimon1990,
+  author  = {Kaplan, Craig A. and Simon, Herbert A.},
+  title   = {In Search of Insight},
+  journal = {Cognitive Psychology},
+  volume  = {22},
+  number  = {3},
+  pages   = {374--419},
+  year    = {1990},
+  doi     = {10.1016/0010-0285(90)90008-R},
+  about   = {让 23 名大学生做残缺棋盘的题。棋盘空白时平均要 37 分钟，格子里写上“面包”和“黄油”时只要 17 分钟。每组只有 5 到 7 人。},
+  about-en     = {Twenty-three students were given the problem of the mutilated chessboard. With a blank board they needed 37 minutes on average, with “bread” and “butter” written in the squares only 17. Each group had only five to seven people.}
+}
+
 @article{kaye2007,
   author = {Kaye, Richard and Wong, Tin Lok},
   title = {On Interpretations of Arithmetic and Set Theory},
@@ -928,6 +1215,17 @@
   doi = {10.1305/ndjfl/1193667707},
   about = {说明自然数的算术与有限集合的理论怎样互相翻译，以及要加上哪一条公理，来回才回到原处。},
   about-en     = {Explains how the arithmetic of natural numbers and the theory of finite sets translate into each other, and which axiom must be added for the round trip to lead back to the start.}
+}
+
+@book{kelly1979,
+  author    = {Kelly, Frank P.},
+  title     = {Reversibility and Stochastic Networks},
+  publisher = {Wiley},
+  address   = {Chichester},
+  year      = {1979},
+  url       = {http://www.statslab.cam.ac.uk/~frank/BOOKS/kelly_book.html},
+  about     = {讲可逆过程的教科书，作者在网上公开了全书。本书用其中两条定理：什么时候一个随机过程正着放和倒着放分不出来，以及怎样只看绕圈的机会就能判断。},
+  about-en     = {A textbook on reversible processes, put online in full by its author. The book uses two of its theorems: when a random process looks the same forward and backward, and how the chances around each loop decide this.}
 }
 
 @book{kepler1611,
@@ -952,6 +1250,48 @@
   url       = {https://arxiv.org/abs/2506.07962},
   about     = {比较 350 多个语言模型的错误。两个模型都答错时，常常错成同一个答案，越强的模型越是这样。},
   about-en     = {Compares the errors of more than 350 language models. When two models are both wrong, they often give the same wrong answer, and stronger models do so more.}
+}
+
+@article{kleene1938,
+  author  = {Kleene, S. C.},
+  title   = {On Notation for Ordinal Numbers},
+  journal = {Journal of Symbolic Logic},
+  volume  = {3}, number = {4}, pages = {150--155}, year = {1938},
+  doi     = {10.2307/2267778},
+  about   = {递归定理的出处：对程序的任何一种机械的改写，总有一个程序，改写前后做的事完全一样。},
+  about-en     = {The source of the recursion theorem: for any mechanical way of rewriting programs, there is a program that does exactly the same before and after the rewriting.}
+}
+
+@misc{klein1872,
+  author  = {Klein, Felix},
+  title   = {Vergleichende Betrachtungen über neuere geometrische Forschungen},
+  year    = {1872},
+  howpublished = {Erlangen. Reprinted in Mathematische Annalen 43 (1893), 63--100. English translation by M. W. Haskell},
+  doi     = {10.1007/BF01446615},
+  url     = {https://arxiv.org/abs/0807.3161},
+  about   = {《埃尔朗根纲领》。提出一种几何就是研究在一个变换群下不变的性质。本书用的是可以免费阅读的英译本。},
+  about-en     = {The Erlangen Program: a geometry is the study of the properties that do not change under a group of transformations. The book used the English translation, which is free to read.}
+}
+
+@article{kleinberg2021,
+  author  = {Kleinberg, Jon and Raghavan, Manish},
+  title   = {Algorithmic Monoculture and Social Welfare},
+  journal = {Proceedings of the National Academy of Sciences},
+  year    = {2021}, volume = {118}, number = {22}, pages = {e2018340118},
+  doi     = {10.1073/pnas.2018340118},
+  url     = {https://arxiv.org/abs/2101.05853},
+  about   = {证明在一定条件下，两家公司都改用同一个更准的算法，对各自都划算，合起来的结果却比各用各的判断更差。平常就会如此，不需要意外的冲击。},
+  about-en     = {Proves that under certain conditions two firms are each better off using the same more accurate algorithm, while the overall result is worse than if each used its own judgment. This happens in ordinary times and needs no outside shock.}
+}
+
+@article{kreisel1956,
+  author  = {Kreisel, Georg},
+  title   = {Some Uses of Metamathematics},
+  journal = {The British Journal for the Philosophy of Science},
+  volume  = {7}, number = {26}, pages = {161--173}, year = {1956},
+  doi     = {10.1093/bjps/VII.26.161},
+  about   = {指出从哥德尔的工作可以推出：算术定理的证明里用到的选择公理和连续统假设都能去掉。本书经逻辑学家 Enayat 的引文使用这一段。},
+  about-en     = {Points out that it follows from Gödel’s work that the axiom of choice and the continuum hypothesis can be removed from proofs of theorems of arithmetic. The book knows this passage through a quotation by the logician Enayat.}
 }
 
 @article{kromer2006,
@@ -1077,6 +1417,16 @@
   about-en     = {Separates three senses in which earlier choices affect later results.}
 }
 
+@article{lindstrom1969,
+  author  = {Lindström, Per},
+  title   = {On Extensions of Elementary Logic},
+  journal = {Theoria},
+  volume  = {35}, number = {1}, pages = {1--11}, year = {1969},
+  doi     = {10.1111/j.1755-2567.1969.tb00356.x},
+  about   = {证明同时具有紧致性和 Löwenheim–Skolem 性质的逻辑，表达力不会超过一阶逻辑。},
+  about-en     = {Proves that a logic with both compactness and the Löwenheim–Skolem property can express no more than first-order logic.}
+}
+
 @misc{linuxabi,
   title        = {{Linux} {ABI} Description},
   howpublished = {Documentation/ABI/README, Linux kernel source},
@@ -1101,6 +1451,26 @@
   doi     = {10.2178/jsl/1333566640},
   about   = {证明了二元组的拉姆齐定理推不出五组公理中的第二组。这样，它与五组中的哪一组都不等价。},
   about-en     = {Proves that Ramsey’s theorem for pairs does not imply the second of the five groups of axioms. It is therefore equivalent to none of the five.}
+}
+
+@article{lob1955,
+  author  = {Löb, M. H.},
+  title   = {Solution of a Problem of {Leon Henkin}},
+  journal = {Journal of Symbolic Logic},
+  volume  = {20}, number = {2}, pages = {115--118}, year = {1955},
+  doi     = {10.2307/2266895},
+  about   = {勒布定理的原文。系统如果能证明“若我能证明 A，则 A”，就已经能证明 A。},
+  about-en     = {The original paper on Löb’s theorem. If a system can prove “if I can prove A, then A”, it can already prove A.}
+}
+
+@article{longpre1995,
+  author  = {Longpré, Luc and Watanabe, Osamu},
+  title   = {On Symmetry of Information and Polynomial Time Invertibility},
+  journal = {Information and Computation},
+  volume  = {121}, number = {1}, pages = {14--22}, year = {1995},
+  doi     = {10.1006/inco.1995.1120},
+  about   = {限制计算时间以后，如果信息的对称仍然成立，单向函数就不存在；如果 P = NP，对称就成立。会议版发表于 1992 年。},
+  about-en     = {Under a limit on computing time, one-way functions do not exist if the symmetry of information still holds; and if P = NP, the symmetry holds. A conference version appeared in 1992.}
 }
 
 @article{lucas1961,
@@ -1159,6 +1529,16 @@
   about-en     = {Separates several uses of a “foundation of mathematics”, then compares which of them set theory, category theory and type theory suit best.}
 }
 
+@book{maier1983,
+  author    = {Maier, David},
+  title     = {The Theory of Relational Databases},
+  publisher = {Computer Science Press},
+  year      = {1983},
+  url       = {https://www2.informatik.hu-berlin.de/logik/lehre/fm-lehre/regularly/logdb/maier/C13.pdf},
+  about     = {数据库理论的教科书。第 13 章讲不成环的表，列出十种等价的说法，其中一种是可以沿着一棵树把限制依次传给邻居。},
+  about-en     = {A textbook on the theory of databases. Chapter 13, on tables that form no cycle, lists ten equivalent descriptions, one of which is that constraints can be handed from neighbor to neighbor along a tree.}
+}
+
 @article{mathias2002,
   author  = {Mathias, A. R. D.},
   title   = {A Term of Length 4 523 659 424 929},
@@ -1209,6 +1589,28 @@
   about-en     = {Lecture notes on points and lines. They prove that a finite affine plane has n squared points and n squared plus n lines.}
 }
 
+@article{morris2000,
+  author  = {Morris, Stephen},
+  title   = {Contagion},
+  journal = {The Review of Economic Studies},
+  year    = {2000}, volume = {67}, number = {1}, pages = {57--78},
+  doi     = {10.1111/1467-937X.00121},
+  about   = {一种新做法能不能从少数人传遍整个网络。传不开，当且仅当外面总有抱得够紧的圈子；任何网络上，门槛都不超过一半。},
+  about-en     = {Can a new practice spread from a few people through a whole network? It fails to spread exactly when there are close enough circles outside; on any network the threshold is at most one half.}
+}
+
+@techreport{mosleh1989,
+  author      = {Mosleh, A. and Fleming, K. N. and Parry, G. W. and Paula, H. M. and Worledge, D. H. and Rasmuson, D. M.},
+  title       = {Procedures for Treating Common Cause Failures in Safety and Reliability Studies: Analytical Background and Techniques},
+  institution = {U.S. Nuclear Regulatory Commission},
+  number      = {NUREG/CR-4780, Vol. 2},
+  year        = {1989},
+  doi         = {10.2172/6564737},
+  url         = {https://www.osti.gov/servlets/purl/6564737},
+  about       = {核电站安全分析的方法报告。附录 C 给出最简单的共同原因模型：每个部件的失效里有固定的一份来自共同原因，一来就全部失效。报告也说明了它在部件多时会高估风险。},
+  about-en     = {A report on methods for the safety analysis of nuclear power plants. Appendix C gives the simplest model of a common cause: a fixed share of each component’s failures comes from a cause that makes all of them fail. The report also says that this overstates the risk when there are many components.}
+}
+
 @article{muller1997,
   author = {Muller, F. A.},
   title = {The Equivalence Myth of Quantum Mechanics, Part {I}},
@@ -1218,16 +1620,6 @@
   url = {https://webspace.science.uu.nl/~mulle106/MythQM1-SHPMP1997.pdf},
   about = {逐步检查薛定谔 1926 年的等价证明，认为两套理论当时既没有被证明等价，实际上也不等价。},
   about-en     = {Goes step by step through Schrödinger’s proof of equivalence of 1926 and holds that the two theories were neither proved equivalent then nor in fact equivalent.}
-}
-
-@article{murray2016,
-  author  = {Murray, Fiona and Aghion, Philippe and Dewatripont, Mathias and Kolev, Julian and Stern, Scott},
-  title   = {Of Mice and Academics: Examining the Effect of Openness on Innovation},
-  journal = {American Economic Journal: Economic Policy},
-  year    = {2016}, volume = {8}, number = {1}, pages = {212--252},
-  doi     = {10.1257/pol.20140062},
-  about   = {两类基因改造小鼠放宽使用以后，来了更多新的研究者，题目也更多样，新小鼠的产生没有减少。},
-  about-en     = {After the use of two kinds of genetically modified mice was made easier, more new researchers came, the topics became more varied, and no fewer new mice were made.}
 }
 
 @techreport{murray2009,
@@ -1240,6 +1632,16 @@
   url         = {https://www.nber.org/papers/w14819},
   about       = {同一项研究较早的稿子，本书引用的百分比出自这里。},
   about-en    = {An earlier version of the same study; the percentages in this book come from it.}
+}
+
+@article{murray2016,
+  author  = {Murray, Fiona and Aghion, Philippe and Dewatripont, Mathias and Kolev, Julian and Stern, Scott},
+  title   = {Of Mice and Academics: Examining the Effect of Openness on Innovation},
+  journal = {American Economic Journal: Economic Policy},
+  year    = {2016}, volume = {8}, number = {1}, pages = {212--252},
+  doi     = {10.1257/pol.20140062},
+  about   = {两类基因改造小鼠放宽使用以后，来了更多新的研究者，题目也更多样，新小鼠的产生没有减少。},
+  about-en     = {After the use of two kinds of genetically modified mice was made easier, more new researchers came, the topics became more varied, and no fewer new mice were made.}
 }
 
 @misc{nistmetric,
@@ -1311,6 +1713,16 @@
   about-en     = {Pauli computed the energies of hydrogen with matrix mechanics, submitting a few days before Schrödinger did it with the wave equation.}
 }
 
+@article{peixoto1962,
+  author  = {Peixoto, Maurício Matos},
+  title   = {Structural Stability on Two-Dimensional Manifolds},
+  journal = {Topology},
+  year    = {1962}, volume = {1}, number = {2}, pages = {101--120},
+  doi     = {10.1016/0040-9383(65)90018-2},
+  about   = {证明在可定向的紧致曲面上，任何一个流稍加改动就能变成结构稳定的，并说明稳定的流是什么样子。},
+  about-en     = {Proves that on orientable compact surfaces, any flow can be made structurally stable by a small change, and describes what the stable flows look like.}
+}
+
 @book{piaget1970,
   author = {Piaget, Jean},
   title = {Structuralism},
@@ -1331,6 +1743,16 @@
   about-en     = {Planck’s late autobiography. Page 22 says that a new scientific truth wins because its opponents gradually die, and a new generation grows up familiar with it.}
 }
 
+@inproceedings{presburger1929,
+  author  = {Presburger, M.},
+  title   = {Über die {Vollständigkeit} eines gewissen {Systems} der {Arithmetik} ganzer {Zahlen}, in welchem die {Addition} als einzige {Operation} hervortritt},
+  booktitle = {Comptes Rendus du {I} Congrès des Mathématiciens des Pays Slaves},
+  address = {Warsaw},
+  pages   = {92--101}, year = {1929},
+  about   = {只有加法、没有乘法的算术是完全的，每句话都能证明或者否定，而且有机械的判定办法。它说明哥德尔定理的条件不能省。},
+  about-en     = {Arithmetic with addition but without multiplication is complete: every sentence can be proved or refuted, and there is a mechanical method to decide which. It shows that the conditions of Gödel’s theorem cannot be dropped.}
+}
+
 @incollection{pudlak1998,
   author  = {Pudlák, Pavel},
   title   = {The Lengths of Proofs},
@@ -1344,6 +1766,26 @@
   about-en     = {The standard survey of the length of proofs.}
 }
 
+@article{pughpeixoto2008,
+  author  = {Pugh, Charles and Peixoto, Maurício Matos},
+  title   = {Structural Stability},
+  journal = {Scholarpedia},
+  year    = {2008}, volume = {3}, number = {9}, pages = {4008},
+  doi     = {10.4249/scholarpedia.4008},
+  about   = {结构稳定的历史和主要定理，由两位亲历者撰写。本书关于各条定理的条件依据这一篇。},
+  about-en     = {The history and the main theorems of structural stability, written by two people who took part in it. The book follows this article for the conditions of the theorems.}
+}
+
+@article{putnam1965,
+  author  = {Putnam, Hilary},
+  title   = {Trial and Error Predicates and the Solution to a Problem of {Mostowski}},
+  journal = {Journal of Symbolic Logic},
+  volume  = {30}, number = {1}, pages = {49--57}, year = {1965},
+  doi     = {10.2307/2270581},
+  about   = {研究允许改主意的判定程序：答案可以改有限次，但没有人知道是否已经改完。证明这样能判定的，恰好是算术层次里的 Δ⁰₂ 一类。},
+  about-en     = {Studies decision programs that may change their mind: an answer may change finitely many times, but nobody knows whether it has changed for the last time. Proves which sets can be decided in this way.}
+}
+
 @misc{pythonref,
   author = {{Python Software Foundation}},
   title  = {The {Python} Language Reference: Introduction},
@@ -1351,6 +1793,20 @@
   note   = {accessed 2026-12-23},
   about  = {官方文档说，CPython 是最早、维护最多的实现，用 C 写成。},
   about-en     = {The official documentation says that CPython is the original and most maintained implementation, and that it is written in C.}
+}
+
+@article{quine1951,
+  author  = {Quine, W. V.},
+  title   = {Main Trends in Recent Philosophy: Two Dogmas of Empiricism},
+  journal = {The Philosophical Review},
+  volume  = {60},
+  number  = {1},
+  pages   = {20--43},
+  year    = {1951},
+  doi     = {10.2307/2181906},
+  url     = {https://www.ditext.com/quine/quine.html},
+  about   = {把全部知识比作一块只有边缘接触经验的织物。没有一句话免于修改，逻辑也不例外，只是我们倾向于尽量少动。},
+  about-en     = {Compares the whole of knowledge to a fabric that touches experience only along its edges. No statement is immune to revision, logic included; we merely tend to disturb as little as possible.}
 }
 
 @article{raatikainen1998,
@@ -1403,6 +1859,16 @@
   about-en     = {Proposes choosing a model by the shortest description.}
 }
 
+@article{robinson1956,
+  author  = {Robinson, Abraham},
+  title   = {A Result on Consistency and Its Application to the Theory of Definition},
+  journal = {Indagationes Mathematicae (Proceedings)},
+  volume  = {59}, pages = {47--58}, year = {1956},
+  doi     = {10.1016/S1385-7258(56)50008-X},
+  about   = {证明两套理论什么时候合起来仍然相容。由它也能推出 Beth 的可定义性定理。},
+  about-en     = {Shows when two theories remain consistent after they are joined. Beth’s theorem on definability can be derived from it.}
+}
+
 @article{rosenstock2017,
   author  = {Rosenstock, Sarita and Bruner, Justin and O'Connor, Cailin},
   title   = {In Epistemic Networks, Is Less Really More?},
@@ -1452,6 +1918,16 @@
   url          = {https://spectrum.ieee.org/osi-the-internet-that-wasnt},
   about        = {讲述分成七层、得到各国政府支持的 OSI 网络协议怎样输给 TCP/IP。},
   about-en     = {How the OSI network protocols, in seven layers and with the support of governments, lost to TCP/IP.}
+}
+
+@article{scheffer2001,
+  author  = {Scheffer, Marten and Carpenter, Steve and Foley, Jonathan A. and Folke, Carl and Walker, Brian},
+  title   = {Catastrophic Shifts in Ecosystems},
+  journal = {Nature},
+  year    = {2001}, volume = {413}, number = {6856}, pages = {591--596},
+  doi     = {10.1038/35098000},
+  about   = {综述湖泊、珊瑚礁、林地等系统的突变。条件过了门槛，系统突然翻过去；只把条件恢复到原来，还不能使它翻回来。},
+  about-en     = {A survey of sudden shifts in lakes, coral reefs, woodlands and other systems. Once the conditions pass a threshold the system tips over, and restoring the earlier conditions is not enough to tip it back.}
 }
 
 @inproceedings{schlimm2008,
@@ -1519,6 +1995,24 @@
   about-en     = {An interview with Cartier, a member of Bourbaki, who explains among other things why its books have almost no pictures.}
 }
 
+@misc{sepchurchturing,
+  author       = {Copeland, B. Jack},
+  title        = {The {Church--Turing} Thesis},
+  howpublished = {Stanford Encyclopedia of Philosophy},
+  url          = {https://plato.stanford.edu/entries/church-turing/},
+  about        = {讲清楚哪些是证明了的：几种定义划出同一批函数；哪些是论题：这一批就是直觉上能算的全部。},
+  about-en     = {Separates what has been proved, that several definitions pick out the same functions, from what is a thesis, that these are all the functions that can be computed in the intuitive sense.}
+}
+
+@misc{sepdefinitions,
+  author  = {Gupta, Anil and Mackereth, Stephen},
+  title   = {Definitions},
+  howpublished = {Stanford Encyclopedia of Philosophy},
+  url     = {https://plato.stanford.edu/entries/definitions/},
+  about   = {讲定义要满足的两个条件：不增加旧词汇里的定理，并且可以消去。},
+  about-en     = {Explains the two conditions a definition should meet: it adds no theorem in the old vocabulary, and it can be eliminated.}
+}
+
 @misc{sepentangle,
   author       = {Bub, Jeffrey},
   title        = {Quantum Entanglement and Information},
@@ -1526,6 +2020,15 @@
   url          = {https://plato.stanford.edu/entries/qt-entangle/},
   about        = {量子纠缠的哲学和历史介绍。},
   about-en     = {The philosophy and history of quantum entanglement.}
+}
+
+@misc{sepfrege,
+  author       = {Cook, Roy},
+  title        = {Frege's Logic},
+  howpublished = {Stanford Encyclopedia of Philosophy},
+  url          = {https://plato.stanford.edu/entries/frege-logic/},
+  about        = {弗雷格的逻辑新在哪里：用函数和自变量代替主词和谓词，量词可以套着用。},
+  about-en     = {What was new in Frege’s logic: functions and arguments in place of subjects and predicates, and quantifiers that can be nested.}
 }
 
 @misc{sepkuhn,
@@ -1556,6 +2059,15 @@
   about-en     = {An entry of the Stanford Encyclopedia of Philosophy on how to find out exactly which axioms a theorem needs.}
 }
 
+@misc{sepsquare,
+  author       = {Parsons, Terence and Ciola, Graziana},
+  title        = {The Traditional Square of Opposition},
+  howpublished = {Stanford Encyclopedia of Philosophy},
+  url          = {https://plato.stanford.edu/entries/square/},
+  about        = {传统逻辑怎样处理“没有任何东西属于它”的类。作者说明，传统的学说本身没有矛盾，现代换了读法。},
+  about-en     = {How traditional logic dealt with classes that nothing belongs to. The authors explain that the traditional doctrine did not contradict itself, and that modern logic changed the reading.}
+}
+
 @incollection{sepstructuralism,
   author = {Reck, Erich and Schiemer, Georg},
   title = {Structuralism in the Philosophy of Mathematics},
@@ -1584,6 +2096,16 @@
   about-en     = {Holds that structures exist in their own right and that numbers are positions in a structure. The view is given here after the Stanford Encyclopedia of Philosophy.}
 }
 
+@book{shen2017,
+  author  = {Shen, A. and Uspensky, V. A. and Vereshchagin, N.},
+  title   = {{Kolmogorov} Complexity and Algorithmic Randomness},
+  series  = {Mathematical Surveys and Monographs}, volume = {220},
+  publisher = {American Mathematical Society}, year = {2017},
+  doi     = {10.1090/surv/220},
+  about   = {关于最短描述的教科书。信息对称定理的两种版本，连同误差的大小和证明，都依据它。},
+  about-en     = {A textbook on shortest descriptions. The two versions of the theorem on the symmetry of information, with the size of the error and the proofs, follow it.}
+}
+
 @article{simon1962,
   author  = {Simon, Herbert A.},
   title   = {The Architecture of Complexity},
@@ -1605,6 +2127,16 @@
   doi       = {10.1017/CBO9780511581007},
   about     = {反推数学的标准参考书，说明许多常见的定理各自恰好需要多强的公理。},
   about-en     = {The standard reference on reverse mathematics, which shows how strong the axioms must be for many well-known theorems.}
+}
+
+@article{smale1966,
+  author  = {Smale, Stephen},
+  title   = {Structurally Stable Systems Are Not Dense},
+  journal = {American Journal of Mathematics},
+  year    = {1966}, volume = {88}, number = {2}, pages = {491--496},
+  doi     = {10.2307/2373203},
+  about   = {给出高维的反例：有的系统，附近没有一个结构稳定的系统。},
+  about-en     = {A counterexample in higher dimensions: there are systems with no structurally stable system near them.}
 }
 
 @article{soddy1913,
@@ -1669,6 +2201,16 @@
   url          = {https://math.mit.edu/~drew/grh/},
   about        = {逐项列出对黎曼猜想形式证明的检查，包括文件数、所用公理和各个检查程序的结果。},
   about-en     = {Lists the checks made on the formal proof of the Riemann hypothesis: the number of files, the axioms used and the result of each checker.}
+}
+
+@article{svenonius1959,
+  author  = {Svenonius, Lars},
+  title   = {A Theorem on Permutations in Models},
+  journal = {Theoria},
+  volume  = {25}, number = {3}, pages = {173--178}, year = {1959},
+  doi     = {10.1111/j.1755-2567.1959.tb00301.x},
+  about   = {说明一个关系能不能定义，要看所有模型的自同构，只看一个模型不够。},
+  about-en     = {Shows that whether a relation can be defined depends on the automorphisms of all models; looking at a single model is not enough.}
 }
 
 @misc{sweden1955,
@@ -1759,6 +2301,19 @@
   about-en     = {An early criticism: Chaitin’s mathematics is right but does not support his reading of Gödel’s theorem. Infinitely many different theories of arithmetic have the same constant.}
 }
 
+@article{vorobev1962,
+  author  = {Vorob'ev, N. N.},
+  title   = {Consistent Families of Measures and Their Extensions},
+  journal = {Theory of Probability \& Its Applications},
+  volume  = {7},
+  number  = {2},
+  pages   = {147--163},
+  year    = {1962},
+  doi     = {10.1137/1107014},
+  about   = {几个只管一部分的概率分布，两两一致时，什么时候一定有一个总的分布。答案只看各部分怎样重叠。本书用它说明分段什么时候可靠。},
+  about-en     = {Given several probability distributions that each cover only some of the quantities and agree in pairs, when does an overall distribution always exist? The answer depends only on how the parts overlap.}
+}
+
 @misc{wagner2013,
   author = {Wagner, Luke},
   title  = {asm.js in {Firefox} Nightly},
@@ -1843,6 +2398,26 @@
   about-en     = {A mathematical model of how conventions form: people know only part of the past and make occasional mistakes, and in the long run they almost always settle in one convention.}
 }
 
+@techreport{yudkowsky2013,
+  author  = {Yudkowsky, Eliezer and Herreshoff, Marcello},
+  title   = {Tiling Agents for Self-Modifying {AI}, and the {Löbian} Obstacle},
+  institution = {Machine Intelligence Research Institute},
+  year    = {2013},
+  note    = {Early draft, 7 October 2013},
+  url     = {https://intelligence.org/files/TilingAgentsDraft.pdf},
+  about   = {研究报告草稿。用勒布定理说明，只凭证明行动的程序难以为和自己一样强的后继者担保，并给出两种只在技术上部分解决的办法。},
+  about-en     = {A draft report. Uses Löb’s theorem to show that a program that acts only on what it can prove has difficulty vouching for a successor as strong as itself, and gives two partial solutions.}
+}
+
+@misc{zf155,
+  author  = {Chang, James},
+  title   = {{ZF155}: A 155-State Machine Independent of {ZF}},
+  year    = {2026},
+  url     = {https://github.com/jamesyc/OpenTuring/tree/main/ZF155},
+  about   = {一台 155 个状态的图灵机，连同用证明助手 Lean 写成的证明：集合论的公理 ZF 既证明不了它会停，也证明不了它不会停。没有经过期刊评审。},
+  about-en     = {A Turing machine with 155 states, with a proof written in the proof assistant Lean that the axioms of set theory ZF prove neither that it stops nor that it does not. It has not been reviewed by a journal.}
+}
+
 @article{zollman2007,
   author  = {Zollman, Kevin J. S.},
   title   = {The Communication Structure of Epistemic Communities},
@@ -1863,3 +2438,12 @@
   about-en     = {Disagreement helps for a while and harms if it never ends, with the history of stomach ulcers as an example.}
 }
 
+@article{zvonkinlevin1970,
+  author  = {Zvonkin, A. K. and Levin, L. A.},
+  title   = {The Complexity of Finite Objects and the Development of the Concepts of Information and Randomness by Means of the Theory of Algorithms},
+  journal = {Russian Mathematical Surveys},
+  volume  = {25}, number = {6}, pages = {83--124}, year = {1970},
+  doi     = {10.1070/RM1970v025n06ABEH001269},
+  about   = {证明 x 含有的关于 y 的信息，与 y 含有的关于 x 的信息，相差不超过对数大小。文中说这是 Kolmogorov 和 Levin 各自独立得到的。},
+  about-en     = {Proves that the information x contains about y and the information y contains about x differ by at most a logarithmic amount. The paper says that Kolmogorov and Levin found this independently.}
+}
