@@ -1,4 +1,4 @@
-# The Limits of Structure
+# Structural Limits
 
 A book on why human knowledge has not come to a stop inside one way of thinking.
 
@@ -14,7 +14,7 @@ economics it asks when two structures are the same, why equal ones differ in eff
 better ones often go unused, and how a standstill has ended. It needs some university
 mathematics; chapter 0 covers the logic, computability and category theory it uses.
 
-Published at https://changkun.de/limits-of-structure/. The Chinese edition is the original.
+Published at https://changkun.de/structural-limits/. The Chinese edition is the original.
 
 ## Structure
 

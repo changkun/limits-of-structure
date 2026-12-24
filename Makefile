@@ -9,8 +9,8 @@
 # A published build reads the last commit, never the working tree.
 
 HOST ?= changkunde
-DEST ?= /www/changkun.de/limits-of-structure/
-BASE ?= /limits-of-structure/
+DEST ?= /www/changkun.de/structural-limits/
+BASE ?= /structural-limits/
 SNAPSHOT ?= .cache/snapshot
 LANGS = $(patsubst %/book.yml,%,$(wildcard zh/book.yml en/book.yml))
 BOOKKIT = node node_modules/bookkit/bin/bookkit.ts
@@ -57,6 +57,6 @@ check-text:
 
 deploy: check
 	rsync -az --delete _site/ $(HOST):$(DEST)
-	@echo "published to https://changkun.de/limits-of-structure/"
+	@echo "published to https://changkun.de/structural-limits/"
 
 .PHONY: dev build test og snapshot site check check-shots check-sweep check-bounce check-lines check-text deploy

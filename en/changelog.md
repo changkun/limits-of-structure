@@ -3,6 +3,10 @@ status: done
 ---
 # Changelog {#sec-changelog .unnumbered}
 
+## December 24, 2026: new title and address {#v-title .unnumbered}
+
+The English title is now *Structural Limits*. It used to be *The Limits of Structure*. The Chinese title and the text are unchanged. The book has moved to https://changkun.de/structural-limits/, and the old address no longer works.
+
 ## December 24, 2026: second edition {#v-second .unnumbered}
 
 The whole book goes deeper, and the groundwork needed to read it has been added. The text is about two thirds longer.
@@ -31,4 +35,4 @@ The whole book goes deeper, and the groundwork needed to read it has been added.
 
 ## December 24, 2026
 
-First publication: a preface, eight chapters, a conclusion and five appendices. The source is public on [GitHub](https://github.com/changkun/limits-of-structure), and the footer of every page has a link for reporting a problem with it.
+First publication: a preface, eight chapters, a conclusion and five appendices. The source is public on [GitHub](https://github.com/changkun/structural-limits), and the footer of every page has a link for reporting a problem with it.

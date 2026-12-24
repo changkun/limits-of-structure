@@ -3,6 +3,10 @@ status: done
 ---
 # 更新记录 {#sec-changelog .unnumbered}
 
+## 2026 年 12 月 24 日：英文书名和网址 {#v-title .unnumbered}
+
+英文书名改为 *Structural Limits*，原来是 *The Limits of Structure*。中文书名和正文都没有变。网址改为 https://changkun.de/structural-limits/ ，旧网址不再使用。
+
 ## 2026 年 12 月 24 日：第二版 {#v-second .unnumbered}
 
 全书加深，并补上了读懂它所需的基础。正文增加了约三分之二。
@@ -31,4 +35,4 @@ status: done
 
 ## 2026 年 12 月 24 日
 
-本书第一次发布，包括序、八章、结语和五个附录。源文件公开在 [GitHub](https://github.com/changkun/limits-of-structure) 上，每一页的页脚都可以报告那一页的问题。
+本书第一次发布，包括序、八章、结语和五个附录。源文件公开在 [GitHub](https://github.com/changkun/structural-limits) 上，每一页的页脚都可以报告那一页的问题。

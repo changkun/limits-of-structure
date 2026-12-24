@@ -1,9 +1,9 @@
 # The English edition: the same pages at the same paths as the Chinese original.
-title: The Limits of Structure
+title: Structural Limits
 subtitle: How Knowledge Stalls and Moves On
 author: Changkun Ou
-url: https://changkun.de/limits-of-structure/
-repo: https://github.com/changkun/limits-of-structure
+url: https://changkun.de/structural-limits/
+repo: https://github.com/changkun/structural-limits
 front:
   - index.md
   - preface.md
