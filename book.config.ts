@@ -4,7 +4,7 @@
 
 import { existsSync } from "node:fs";
 import { defineBook } from "bookkit/config.ts";
-import { claims, englishRefs, footerAuthor, frameInContents, head, lines, refNotes } from "./src/hooks.ts";
+import { claims, englishRefs, footerAuthor, frameInContents, head, lines, outsideRefs, refNotes } from "./src/hooks.ts";
 
 export default defineBook({
   bookkit: "716ef7d1ad06ba473e1a6e6ace50d7f9c2fdae01",
@@ -54,7 +54,7 @@ export default defineBook({
     org: { name: "Latere AI", url: "https://latere.ai", mark: "src/styles/latere-mark.svg" },
     source: false,
   },
-  hooks: [englishRefs(), footerAuthor({ en: "Changkun Ou" }), refNotes(), claims(), lines(), frameInContents(), head({
+  hooks: [englishRefs(), footerAuthor({ en: "Changkun Ou" }), refNotes(), claims(), outsideRefs(), lines(), frameInContents(), head({
     zh: "每一套定义和方法都限制人能看到什么、做到什么。这本书讨论知识怎样停滞，又怎样走出停滞。",
     en: "Every set of definitions and methods limits what people can see and do with it. This book is about how knowledge stalls, and how it gets moving again.",
   })],

@@ -227,3 +227,27 @@ export function claims(): Hooks {
     },
   };
 }
+
+// The pages before and after the numbered chapters have no numbers of their own, so a
+// reference to one of their sections would read as a bare title. Chapter 0 numbers its
+// sections in their titles, and a reference to one gives that number; a reference to a
+// section of the conclusion or an appendix names the page it is on.
+export function outsideRefs(): Hooks {
+  const short = (title: string, lang: string) => title.split(lang === "zh" ? "\u3000" : /[:.] /)[0];
+  return {
+    html(html, page, ed) {
+      const zh = ed.lang === "zh";
+      const own = new Map([...ed.book.front, ...ed.book.back].filter((p) => p.kind !== "index").map((p) => [p.href, ed.titles.get(p.href) ?? ""]));
+      return html.replace(/(<a class="xref" href="(?:@@ROOT@@)?)([^"#]*)(#[^"]*)?(">)([^<]*)(<\/a>)/g, (m, open, href, hash, gt, text, close) => {
+        const title = own.get(href);
+        if (title === undefined || /^(?:图|表|式|Figure|Table|Equation|Eq)/.test(text)) return m;
+        const section = /^(0\.\d+)\s/.exec(text);
+        const name = section ? (zh ? `第 ${section[1]} 节` : `Section ${section[1]}`)
+          : /^(?:第零章|Chapter 0)/.test(text) ? (zh ? "第零章" : "Chapter 0")
+          : text === title || href === page.href ? text
+          : zh ? `${short(title, "zh")}“${text}”` : `${short(title, "en")}, “${text}”`;
+        return `${open}${href}${hash ?? ""}${gt}${name}${close}`;
+      });
+    },
+  };
+}
