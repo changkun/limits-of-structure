@@ -6,6 +6,10 @@ import { at, bySteps, everyone, ring, stepThreshold, threshold } from "../src/si
 import { assemblies, staged, whole } from "../src/sim/watchmakers.ts";
 import { lit, mostLit, place } from "../src/sim/venus.ts";
 import { combine } from "../src/figures/fourturns.ts";
+import { cell, swapped } from "../src/figures/diagonal.ts";
+import { broken } from "../src/figures/disagree.ts";
+import { carried, majority } from "../src/sim/passing.ts";
+import { longRun } from "../src/sim/longrun.ts";
 
 const near = (a: number, b: number, rel = 0.005) => assert.ok(Math.abs(a - b) <= Math.abs(b) * rel, `${a} is not within ${rel} of ${b}`);
 
@@ -71,4 +75,29 @@ test("chapter 3: the ladder with and without lemmas", () => {
     assert.equal(reach, 2 ** n);
     assert.equal(lemmas(n), uses);
   }
+});
+
+test("chapter 4: the swapped diagonal is not a row of the table", () => {
+  const bits = "110100001010101101001010110010010111", row = swapped(bits);
+  for (let i = 0; i < 6; i++) assert.ok(row.some((v, j) => v !== cell(bits, i, j)));
+});
+
+test("chapter 6: two valleys", () => {
+  const near1 = longRun(1, 2), far = longRun(1, 5);
+  near(near1.low, 10 / 11); near(far.low, 10 / 11);
+  near(near1.leaveHigh, 10); near(far.leaveHigh, 1e4); near(near1.leaveLow, 100);
+});
+
+test("chapter 8: three in a ring cannot all differ, a chain and a ring of four can", () => {
+  const least = (shape: string) => Math.min(...[...Array(16).keys()].map((v) => broken(shape, v)));
+  assert.deepEqual(["chain", "odd", "even"].map(least), [0, 1, 0]);
+});
+
+test("chapter 8: an answer handed down", () => {
+  near(majority(1, 0.1, 9)[9], (1 + 0.8 ** 9) / 2, 1e-9);
+  near(majority(2, 0.05, 9)[9], 0.936, 0.001);
+  near(majority(2, 0.25, 9)[9], 0.514, 0.002);
+  near(majority(3, 0.15, 9)[9], 0.833, 0.001);
+  near(majority(3, 0.3, 9)[9], 0.512, 0.002);
+  assert.ok(carried(2, 0.05) > 1 && carried(2, 0.25) < 1 && carried(3, 0.3) < 1);
 });
