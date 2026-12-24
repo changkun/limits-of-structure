@@ -18,8 +18,8 @@ Published at https://changkun.de/limits-of-structure/. The Chinese edition is th
 
 ## Structure
 
-A preface, eight chapters in three parts, a conclusion and five appendices. A section whose
-title begins with 支线 is a side topic and can be skipped.
+A preface, eight chapters in three parts, a conclusion and five appendices. A section marked
+as a side topic in its title can be skipped.
 
 | Part | Chapters |
 |---|---|
