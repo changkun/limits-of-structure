@@ -16,6 +16,7 @@ The whole book goes deeper, and the groundwork needed to read it has been added.
 - @sec-waysout used to say that people who trusted the old geometry had no reason not to trust the new one. Beltrami’s model shows only this: if the old geometry has no contradiction, the new one has none either.
 - @sec-waysout and @sec-inheritance used to say that most new structures later disappeared, and that the irregular verbs that remained were precisely the most common ones. There are no data for the first statement, and it has been removed. The second now says that the more common the verbs, the larger the share that remained.
 - The conclusion used to say that Bourbaki’s books discussed category theory from 1956 on. More exactly, Bourbaki had read a draft written with categories as early as 1955. The conclusion also said that in the experiment on writing programs freely, no run extended a program that already existed. In most runs of that experiment there was no existing program to extend, and the sentence has been removed.
+- The conclusion and @sec-li-telling used to say that nobody had fully understood the proof of the Riemann hypothesis, and that there was no complete proof for human readers. There are now a written proof and an exposition of it, neither of them peer reviewed yet.
 
 **Additions.**
 

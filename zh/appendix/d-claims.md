@@ -53,7 +53,7 @@ synopsis: 全书的主要论断各是哪一种，依据是什么，什么事实�
 | 恒星视差靠更好的仪器解决 | @sec-to-instruments | 选哪颗星来量，也靠想法 |
 | asm.js 到 WebAssembly 的每一步，先换的人都不吃亏 | @sec-wo-steps | 只有一个例子，而且是成功的 |
 | 水星近日点的偏差最后由新理论解释 | @sec-wo-signals | 同样的信号也曾把人引向不存在的行星 |
-| 黎曼猜想有了证明，经过程序检查 | [结语](@@ROOT@@zh/conclusion.html#sec-cl-ai) | 人还没有完整地读懂，也没有经过期刊评审 |
+| 黎曼猜想有了证明，经过程序检查 | [结语](@@ROOT@@zh/conclusion.html#sec-cl-ai) | 把它写成文字、供人阅读的文章已经有了，还没有经过同行评议 |
 | 使用人工智能的论文涉及的题目范围较窄 | [结语](@@ROOT@@zh/conclusion.html#sec-cl-ai) | 相关，还不能确定因果 |
 
 ## 判断 {.unnumbered}

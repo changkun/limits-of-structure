@@ -53,7 +53,7 @@ The results of a model change with its assumptions. The last column names the as
 | Stellar parallax was solved by better instruments | @sec-to-instruments | The choice of star to measure also depended on ideas |
 | At every step from asm.js to WebAssembly, those who switched first did not lose | @sec-wo-steps | Only one example, and a successful one |
 | The deviation of Mercury’s perihelion was finally explained by a new theory | @sec-wo-signals | The same kind of signal had also led people to a planet that does not exist |
-| The Riemann hypothesis has a proof, checked by programs | [Conclusion](@@ROOT@@en/conclusion.html#sec-cl-ai) | People have not yet fully understood it, and it has not been refereed by a journal |
+| The Riemann hypothesis has a proof, checked by programs | [Conclusion](@@ROOT@@en/conclusion.html#sec-cl-ai) | There are papers that write it out for human readers, and they have not been peer reviewed yet |
 | Papers that use artificial intelligence cover a narrower range of topics | [Conclusion](@@ROOT@@en/conclusion.html#sec-cl-ai) | A correlation; the cause is not settled |
 
 ## Judgments {.unnumbered}

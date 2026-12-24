@@ -123,11 +123,13 @@ Whether translation between disciplines has become cheaper too, no data were fou
 
 The proof of the Riemann hypothesis also raises a new problem.
 
-It has been checked, and people have not yet read it through with full understanding. Alpöge himself wrote that when he published the proof he had not yet mastered all the mathematics around it [@alpoge2026]. The Clay Mathematics Institute, which set the Millennium Prizes, called it a moment of great historical significance, and added that the way from the announcement to a rigorous human understanding will be hard [@clay2026]. [record]
+It has been checked, but the check does not explain why it holds. Alpöge himself wrote that when he published the proof he had not yet mastered all the mathematics around it [@alpoge2026]. The Clay Mathematics Institute, which set the Millennium Prizes, called it a moment of great historical significance, and added that the way from the announcement to a rigorous human understanding will be hard [@clay2026]. [record]
 
-In the terms of this book, what is missing is a translation: from the form that machines can check into a form that people can use. Writing things in a form that machines can check has become cheap. Reading and understanding them is still expensive.
+People have started on this way. One week later there was a complete proof written for human readers, which cites only the existing mathematical literature and none of the Lean files [@liu2026]. A little more than a week after that, another paper explained how the proof is organized. Its author states that in some places the argument goes beyond his own background, and that there he relies on the Lean files and on a model’s reading of them [@banks2026]. None of these papers has been peer reviewed yet. [record]
 
-As @sec-inheritance says, what can be handed down is often the part that others can take away and use by itself. A proof that only machines have checked tells people that a sentence is true, and that is already worth a great deal. But whether it contains new building blocks that can be used elsewhere will be known only when someone has fully understood it. If many future results are obtained in this way, knowledge will divide into two parts, one that people can use and one that they only know to be right. Translation between the two will be the new bottleneck. [judgment]
+In the terms of this book, this is a translation: from the form that machines can check into a form that people can use. Writing things in a form that machines can check has become cheap. Reading and understanding them is still expensive.
+
+As @sec-inheritance says, what can be handed down is often the part that others can take away and use by itself. A proof that only machines have checked tells people that a sentence is true, and that is already worth a great deal. But whether it contains new building blocks that can be used elsewhere will be known only when more people have understood it. If many future results are obtained in this way, knowledge will divide into two parts, one that people can use and one that they only know to be right. Translation between the two will be the new bottleneck. [judgment]
 
 ### What can be done
 
