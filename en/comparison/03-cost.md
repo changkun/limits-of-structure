@@ -95,6 +95,20 @@ One addition to resolution is enough to make the hard problem easy. In 1976 Cook
 
 The ladder in @fig-ladder and the pigeons here make the same point. What can be reached is the same, and so is what is known at the beginning. The enormous difference comes from what may be said in between, and from whether something once said can be used again and again. Resolution has to be able to give a complicated sentence a name before it can state useful conclusions in between.
 
+## What a name does: the mutilated chessboard {#sec-co-chessboard}
+
+Another example of what is gained by giving something a name is easier to picture.
+
+Take a chessboard of 8 by 8 squares and cut off the two squares in the top left and bottom right corners, which leaves 62 squares. A domino covers exactly two adjacent squares. Can 31 dominoes cover all the squares that are left?
+
+If one tries it out domino by domino, there is almost no end to it. Here is another way: color the squares alternately black and white. Two adjacent squares are always one black and one white, so each domino covers one black and one white, and 31 dominoes cover 31 black and 31 white. But the two corners that were cut off have the same color, so what is left is 30 squares of one color and 32 of the other. They cannot be covered.
+
+The problem itself does not mention colors. Color is a new word, and it can be defined entirely in the old words: add the number of the row to the number of the column, and the square counts as white if the sum is odd and as black if it is even. In the terms of @sec-ba-definitions, adding this word does not add a single conclusion about the chessboard. But with it, a proof that was almost impossible to write out becomes a few sentences long.
+
+There is a theorem about this difference as well. Resolution has no way of giving the colors a name. For a mutilated chessboard with sides of length $2n$, the length of a resolution proof grows at least exponentially with $n$ [@dantchev2001]. [theorem] The textbook rules allow sentences as complicated as one likes, so “black” and “white” can be written out in terms of rows and columns even without a name, only at greater length each time. Resolution does not have even this longer way of writing.
+
+Someone who checks every way of laying the dominoes reaches the same conclusion, but cannot say why it is so. Someone who colors the squares can say why in one sentence. The new word tells us no new facts. What it changes is how much we have to look at. @sec-to-chessboard discusses how hard it is for people to think of this new word.
+
 ## The difficulty of finding a proof {#sec-co-finding}
 
 The third kind of cost is the hardest to deal with: even a short proof may not be found.
@@ -117,9 +131,19 @@ If two theories each have finitely many axioms and a finite vocabulary, have the
 
 This means: if one side has a proof of length $m$, the other side has a proof whose length is at most some fixed power of $m$ times a fixed number. The two theories determine the power and the number, and both can be large. The set theory ZF and Peano arithmetic have infinitely many axioms, so the result cannot be applied to them directly.
 
-The reasoning is outlined in [Appendix B](@@ROOT@@en/appendix/b-theorems.html). There were results of this kind long before: Cook and Reckhow proved that the various textbook rules for propositional logic, whichever axioms and connectives are chosen, can also be translated into one another with proof lengths that differ only by a polynomial [@cook1979; @reckhow1976]. [theorem]
+The reasoning is outlined in [Appendix B](@@ROOT@@en/appendix/b-theorems.html). There were results of this kind long before: Cook and Reckhow proved that the various textbook rules for propositional logic, whichever axioms and connectives are chosen, can also be translated into one another with proof lengths that differ only by a polynomial [@cook1979; @reckhow1976]. Avigad proved that in first-order logic, when the only words added are words for relations that can be defined, the length saved is almost never more than polynomial [@avigad2003]. [theorem]
 
 A polynomial difference is not always small in practice. Suppose one wants to say “an odd number of these 32 propositions are true”. With a word for “exactly one of them holds”, each proposition is written only once. With only “and”, “or” and “not”, the propositions have to be written at least 1,024 times in all [@rossman2019]. [theorem] If a proof becomes ten times longer, people may give up. But this is a different matter from an exponential difference: more time and more hands can make up for the first, and they cannot make up for the second.
+
+## Cheap one way, costly the other {#sec-co-classes}
+
+If the additional words cannot be defined in the old ones, the difference can become large again, even though not one more of the old sentences can be proved.
+
+Set theory is commonly written in two ways. ZF speaks only of sets. GB speaks of “classes” as well. “All sets”, for example, is a class, and it is too large to count as a set. Of the sentences that speak only of sets, the two can prove exactly the same ones. [theorem]
+
+Translating from ZF to GB takes hardly any effort, because a proof in ZF needs only small changes to become a proof in GB. In the other direction, when a proof in GB is rewritten as a proof in ZF, it sometimes becomes too long to write down. There is a series of sentences that speak only of sets and whose proofs in GB are never long, but whose shortest proofs in ZF grow like the tower of exponentials described above [@pudlak1998]. [theorem] All this assumes that ZF does not contradict itself.
+
+This gives a situation that will come up again and again: **cheap one way, costly the other.** The two sides can reach the same places. People who use GB can use the results of ZF at any time, but people who use ZF cannot get hold of the short proofs of GB. @sec-lk-selection explains that a place of this kind is easy to enter and hard to leave, and that a structure can therefore last for a long time without being very concise.
 
 ## The effort people make {#sec-co-people}
 
@@ -158,6 +182,7 @@ Here are the results of this chapter side by side:
 | Shortest descriptions, any program allowed | A fixed number | The invariance theorem |
 | Shortest descriptions, only one’s own notation | No upper bound | Tally marks and decimal notation |
 | Length of proofs when only the vocabulary changes | Polynomial | Translation line by line |
+| Length of proofs when words that cannot be defined are added and no new sentence in the old words can be proved | A tower of exponentials, and only in one direction | GB and ZF |
 | Length of proofs in resolution and with the textbook rules | Exponential | Haken, Buss |
 | Length of proofs with lemmas and without | A tower of exponentials | Statman, Orevkov |
 | How fast people reach conclusions from diagrams and from text | No general result; it depends on the task | Larkin and Simon |

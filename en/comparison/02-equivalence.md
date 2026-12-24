@@ -112,6 +112,33 @@ One relation lies between mutual interpretation and definitional equivalence: ea
 
 Keeping these relations apart will be useful later. Before saying that a field of study “has changed its structure” or “has only changed its wording”, one has to say at which level the comparison is made.
 
+## Which results survive a change of foundations {#sec-eq-survive}
+
+The various foundations are not equivalent to one another. Can a theorem, then, stop being true because the foundation has been changed?
+
+That depends on what the theorem is about. The closer it is to calculation, the less it is affected. The cases below begin with the least affected.
+
+**Things that a single calculation settles.** 97 is a prime number; a certain program stops within 100 steps. To know such things, one only has to do the calculation once. All foundations that can do basic arithmetic and prove nothing false give the same answers about them. [theorem]
+
+**Conclusions that come with an algorithm.** Some mathematicians do not accept that “a sentence is either true or false” may be used freely. They reason with one rule fewer, and this is called intuitionistic logic. When the arithmetic of the natural numbers is done with each of the two sets of rules, they do not prove equally many sentences. But for one class of sentences the two sides are exactly the same: for every $x$ there is a $y$ such that a certain relation, which can be checked directly, holds [@friedman1978]. [theorem] An example is “for every number there is a prime larger than it”. So when a sentence of this kind has been proved with the usual rules, there is no need to worry. It can also be proved with one rule fewer, and this gives a method for finding $y$ from $x$.
+
+**Sentences about the natural numbers.** Add the axiom of choice to the set theory ZF, and then the generalized continuum hypothesis as well, and many new conclusions about infinite sets can be proved. But among the sentences that speak only of natural numbers, not a single new one can be proved. However the proof of such a sentence uses the axiom of choice, it can always be rewritten as a proof that does without it [@kreisel1956]. [theorem] The reason is the constructible sets described above: in that part both axioms hold, and the natural numbers are exactly the same as the original ones, so a sentence about the natural numbers is true inside that part exactly when it is true outside.
+
+**Sentences about infinite sets.** This is where the foundation begins to matter. Does every vector space have a basis? Is there a set of real numbers whose size lies between that of a countable set and that of all the real numbers? If the foundation is changed, the answers may be different.
+
+:::: {.table #tbl-survive title="Which results are affected when the foundation changes"}
+| What the result is about | After a change of foundation |
+|---|---|
+| things that a single calculation settles | unchanged |
+| for every $x$ there is a $y$ that can be checked | the usual rules and the intuitionistic rules give the same results |
+| any sentence about the natural numbers | the same results with or without the axiom of choice; adding stronger axioms may give more |
+| sentences about infinite sets | may be different |
+::::
+
+The second half of the third row needs an explanation. Axioms which say that very large infinite sets exist do prove some new sentences about the natural numbers, for example “ZFC does not contradict itself”. This sentence says that no number is the number of a proof that derives a contradiction, so it speaks of the natural numbers.
+
+So the statement “mathematics depends on which foundation is chosen” has to be taken one layer at a time. The mathematics that most people use (keeping accounts, engineering calculations, cryptography, the numerical values in physics) lies close to the upper rows. The disputes about changing the foundation take place mainly in the bottom row. [judgment] This is also one reason why several foundations that are not equivalent to one another can exist side by side for a long time: the part that everyone shares is the same everywhere.
+
 ## Are Bourbaki and category theory equivalent? {#sec-eq-bourbaki}
 
 Back to the question left by the previous chapter: is writing structure with sets the same thing as writing structure with arrows?

@@ -96,6 +96,32 @@ Some beginners add numerator to numerator and denominator to denominator. Then 1
 
 In the other direction, when the rule for equality changes, what can be talked about changes with it. Chemistry has an example. Elements were once told apart by the weight of their atoms. At the beginning of the 20th century it was found that some atoms differ in weight and yet cannot be told apart at all by their chemical properties. In 1913 Soddy said that they occupy the same place in the periodic table and therefore called them isotopes, which means just that, the same place, though Soddy still counted them as different elements [@soddy1913]. Later the charge of the nucleus became the standard for telling elements apart, and they became several kinds of atom of one element. Tellurium is heavier than iodine but comes before it, and this old puzzle of the periodic table now had an explanation as well. [record] The atoms were still the same atoms. What had changed was what counts as the same.
 
+## What can be seen inside a structure {#sec-st-visible}
+
+A distinction that was not laid down cannot be seen. This statement can be made very precise, and one can calculate with it.
+
+Go back to the square. Lay down only which of the four corners are adjacent to which, and ask whether any one corner can be singled out. It cannot. Turn the square by 90°, and corners that were adjacent are still adjacent, while every corner has moved to the place of the next one. If a property can be stated by means of “adjacent” and one corner has it, then the other three have it too. In this structure there is no difference between the four corners.
+
+Differences between pairs of corners can be seen, however: some pairs are adjacent and some are not. No turn and no flip changes an adjacent pair into one that is not adjacent.
+
+Now add one rule, and color one corner red. Of the eight moves only two preserve the red: leaving the square still, and flipping it along the diagonal through the red corner. So there is more to see: the red corner, the opposite corner, which is not adjacent to it, and its two neighbors. Between the two neighbors there is still no difference, because the flip exchanges them.
+
+When rules are added, the number of moves that preserve them can only go down, never up, and the number of distinctions that can be seen can only go up, never down. [theorem] So the question can be turned around. To know what a structure cannot see, first find all its automorphisms, that is, all the rearrangements that preserve what was laid down. If some automorphism puts one thing in the place of another, there is no difference between the two in this structure.
+
+In 1872 the geometer Klein used this method to put the various geometries in order [@klein1872]. [record] Each kind of geometry is a choice: a collection of transformations is fixed, and only what does not change under them is studied:
+
+:::: {.table #tbl-klein title="The more transformations are allowed, the less can be seen"}
+| Transformations allowed | What can be seen | What cannot be seen |
+|---|---|---|
+| moving, turning and flipping | lengths, angles, parallel lines | where a figure is, which way it faces |
+| enlarging and shrinking as well | ratios of lengths, angles, parallel lines | length itself |
+| stretching at a slant as well | parallel lines, ratios of lengths along one straight line | angles, the difference between a circle and an ellipse |
+::::
+
+It is not always bad that something cannot be seen. Only when length, too, is treated as something that cannot be seen is it possible to say “these two triangles are similar”.
+
+One point needs care. Things that automorphisms exchange certainly cannot be told apart in words. Things that they do not exchange, however, cannot always be described in a sentence. If there are only finitely many things, the two agree: whatever all the automorphisms preserve can always be stated in a sentence. [theorem] If there are infinitely many, this is no longer certain, and @sec-ba-definitions gave an example with the natural numbers. The point becomes important in @sec-limits: what cannot be seen and what cannot be said are very close to each other, and they are not the same.
+
 ## Bourbaki’s way of writing structure {#sec-st-bourbaki}
 
 How can “structure” itself be written as mathematics? In the 20th century there were two very influential ways of writing it.
@@ -134,6 +160,10 @@ Nothing here asks what is inside an object. Categories were first proposed by Ei
 How, then, is an object recognized? By looking at which arrows there are between it and other objects. Take “a pair of things” as an example. The old way, in set theory, is first to choose a construction to represent the ordered pair $(a, b)$. A common one is $\{\{a\}, \{a, b\}\}$, and as with the number 2 at the start of this chapter there are many others, none of them more correct than the rest. In terms of arrows, let the first item be taken from $A$ and the second from $B$, and let $P$ be all the pairs. $P$ has two arrows: one goes to $A$ and takes out the first item, and one goes to $B$ and takes out the second. For any object $X$, as soon as an arrow to $A$ and an arrow to $B$ are given, there is exactly one arrow from $X$ to $P$ that fits them. Any two objects $P$ of which all this is true are isomorphic to each other. [theorem] What they hold inside no longer has to be asked.
 
 This is true in general. Category theory has a basic theorem called the Yoneda lemma, and one consequence of it concerns two objects: if from every object the arrows to the first and the arrows to the second correspond one to one, and the correspondences are consistent with one another throughout, then the two are isomorphic. [theorem] An object can be determined by all its connections with other objects, and at most the name can differ.
+
+The proof has only one idea: try the first object itself. From the first object to itself there is at least one arrow, the one that “does nothing”. By the assumption, it corresponds to an arrow from the first object to the second. In the same way, the arrow that “does nothing” from the second object to itself corresponds to an arrow from the second object to the first. Because the correspondences are consistent with one another, one can work out that a round trip along these two arrows leads back to the start from either side. @sec-ba-arrows shows this step with numbers and their sizes, and the full proof is in [Appendix F](@@ROOT@@en/appendix/f-proofs.html).
+
+So nothing is lost by saying “look only at the connections, and leave the inside alone”: when there are enough connections, what the inside is like is settled too. The condition is that **all** the connections are looked at. If only some of them are looked at, it may be impossible to tell two different things apart. @sec-equivalence has two rows of switches whose rules are not the same, and looking only at the arrows between their models does not show it.
 
 ## What the axioms do {#sec-st-axioms}
 
