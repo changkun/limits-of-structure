@@ -3,6 +3,7 @@ title: 结构的限度
 subtitle: 知识的停滞与突破
 author: 欧长坤
 url: https://changkun.de/limits-of-structure/
+repo: https://github.com/changkun/limits-of-structure
 front:
   - index.md
   - preface.md

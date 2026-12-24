@@ -3,6 +3,7 @@ title: The Limits of Structure
 subtitle: How Knowledge Stalls and Moves On
 author: Changkun Ou
 url: https://changkun.de/limits-of-structure/en/
+repo: https://github.com/changkun/limits-of-structure
 front:
   - index.md
   - preface.md
