@@ -1,6 +1,6 @@
 ---
 status: done
-synopsis: Everyone would be better off switching together, and still the switch does not come. Three conditions for lock-in, and six examples compared.
+synopsis: Everyone would be better off switching together, and still the switch does not come. Three conditions for lock-in, where things settle in the long run and how long it takes, and six examples compared.
 ---
 # Lock-In: Why Better Structures Go Unused {#sec-lockin}
 
@@ -61,7 +61,7 @@ The model is adapted from the standard model with which economists study how con
 
 Cheap translation has another side. Farrell and Saloner studied converters between two incompatible technologies [@farrell1992]. They found that with converters the degree of compatibility reached in the end is sometimes lower. So cheap translation does not necessarily bring everyone to the new structure, and two structures may exist side by side for a long time. For the question of this book, that is not a bad thing: those who want to use the new structure can already use it. [judgment]
 
-Nor does cheaper translation always lower the threshold. @sec-co-rate points out that the easier it is to translate results from elsewhere, the smaller the extra benefit of switching. Suppose that the benefit of the new structure is always a quarter of the cost of translation. Then for $t$ equal to 2, 4 or 8 the threshold is 37.5% every time. So cheaper translation lowers the threshold only when the benefit of the new structure does not shrink along with it. [model]
+Nor does cheaper translation always lower the threshold. @sec-co-rate points out that the easier it is to translate results from elsewhere, the smaller the extra benefit of switching. Suppose that the benefit of the new structure is always a quarter of the cost of translation. Then for $t$ equal to 2, 4 or 8 the threshold is 37.5% every time. So whether cheaper translation lowers the threshold depends on whether the benefit of the new structure shrinks more slowly. If it does, the threshold falls. If it shrinks just as fast, the threshold stays the same. [model]
 
 ## The cost of learning {#sec-lk-learning}
 
@@ -104,6 +104,72 @@ A change spreads in this way only if the threshold is below one half. Once the c
 
 This also shows what kind of circle can keep a new structure going. Suppose that four tenths of a person’s dealings are inside a circle, and that everyone in the circle has switched. The share this person sees is then at least 40%, which is already over the threshold of 37.5%. Even if nobody outside switches, there is no need to go back. The larger the share of dealings inside the circle, the easier it is to keep the new structure going. The smaller the circle, the greater the chance that everyone in it happens to try together. [model] @sec-waysout makes use of this.
 
+The converse holds as well. Leave the accidental trials aside for now. If everyone in a circle of the old structure has more than 62.5% of their dealings inside it, the new structure cannot get in from outside. In 2000 Morris proved that this is the only obstacle: a new practice that starts with a few people fails to spread through a whole network of dealings exactly when there is always some circle that is knit this tightly [@morris2000]. [theorem] So a circle whose dealings are mostly inside can keep a new structure going, and it can keep an old one going too.
+
+## People who know both structures {#sec-lk-bilingual}
+
+So far everyone could choose only one. In reality there is a third kind of person, who learns both and uses whichever the other person uses.
+
+Bilinguals are often called bridges. Can they help a new structure to spread? This can be worked out in the model above. When knowing both costs very little or a great deal, the outcome is the same with them and without them, and the new structure spreads everywhere. When the cost is moderate, they block the new structure.
+
+Let everyone stand in a ring as before, with $t$ equal to 4 and no other cost of learning. Someone who knows both pays an extra cost $k$, averaged over each collaboration. The benefit is that no collaboration needs translation, and whenever the other person can use the new structure, there is also the extra 1 that the new structure brings.
+
+Look at the place where new and old meet. The person at the edge has a neighbor on one side who uses the new structure and one on the other side who uses the old.
+
+:::: {.table #tbl-bilingual title="What pays best for the person at the edge and for the next one outside"}
+| Choice | Average for the person at the edge | Average for the next one outside, once the person at the edge knows both |
+|---|---|---|
+| Only the old | $-2$ | $0$ |
+| Only the new | $-1$ | $-1$ |
+| Both | $0.5 - k$ | $0.5 - k$ |
+::::
+
+When $k$ is less than 1.5, it pays best for the person at the edge to learn both. Now look at the next one outside. The neighbor on one side knows both and the neighbor on the other uses the old, so no collaboration needs translation. Only when $k$ is less than 0.5 is it worthwhile for this person to learn both too.
+
+So when $k$ is between 0.5 and 1.5, the new structure reaches the first person who knows both and goes no further. Those inside do not have to go back, those outside do not have to follow, and the situation is stable from then on. When $k$ is less than 0.5, everyone first learns both, the old one is no longer of use, and in the end all use only the new one. When $k$ is greater than 1.5, nobody wants to learn both, the person at the edge can only change over completely, and the new structure spreads all the way after all. [model]
+
+Immorlica and coauthors found this phenomenon in 2007. Their model is slightly different and the conclusion is the same: when everyone stands in a line, the old technology can hold off a better new one only if the cost of using both falls in a middle range. With a higher or a lower cost it cannot. When the new technology is at least twice as good as the old one, no cost holds it off [@immorlica2007]. [theorem]
+
+This explains a common situation. In every field a few people know the new language used elsewhere and translate the results from there. Their colleagues are grateful, and have all the less need to learn it themselves. [judgment] These people reduce the harm of the standstill, and they also make it last longer. It was said above that cheap translation lets two structures exist side by side for a long time. Here is another way in which that comes about.
+
+## Where things settle in the long run, and how long it takes {#sec-lk-selection}
+
+The questions so far were about how long it takes a new structure to spread. Another question can be asked: given enough time, in which structure do people mostly end up?
+
+First the situation. There are several structures that can express the same things and differ only in how convenient they are to write in. So far people switched one at a time. Here the whole group is treated as a unit. The group uses one of the structures for a while and now and then changes to another. The greater the cost of changing, the smaller the chance of it. To make the numbers simple, let the chance fall to one tenth for every extra unit of cost. When there are several structures to change to, each of them comes to mind with the same chance.
+
+**Two structures.** Changing from A to B costs 2, and changing from B to A costs 1. So at each step the chance of a change from A to B is 1%, and from B to A it is 10%. By the calculation in @sec-ba-chance, in the long run ten parts of the time out of eleven are spent in A.
+
+Now add 3 to the cost in both directions, which makes them 5 and 4. Both chances fall to one thousandth of what they were. Their ratio has not changed, so it is still ten parts out of eleven in A. What changes is the waiting. Leaving B used to take 10 steps on average, and now it takes 10,000.
+
+Where things settle in the long run depends on the **difference** between the costs in the two directions. How long it takes depends on how large the costs **themselves** are. These are two different things.
+
+**Many structures.** Mountains can help to picture this. To go from one valley to another one has to cross a pass. The difference between the effort of going and the effort of coming back depends only on the heights of the two valleys, and the height of the pass has no influence on it. Suppose the costs between structures are like this too: every structure has a “height”, and the cost of going minus the cost of coming back is exactly the difference between the two heights. Then the time spent in each structure in the long run is settled entirely by its height. For every extra unit of height the time falls to one tenth. Which structure was used first, and how hard it is to change, affect only how long it takes. [theorem]
+
+```{figure}
+//| figure: valleys
+//| label: fig-valleys
+//| fig-cap: "Two structures as two valleys. Raising the pass leaves the long-run shares of time in the two as they are, and multiplies the time it takes to leave. The shares change only when the difference between the two heights changes. The larger the circle, the longer the time spent there; the share is written below it. The numbers are computed; the derivation is in Appendix F."
+```
+
+What could the “height” of a structure be? This book makes a simple assumption: the cost of changing is “how much more has to be said to put things in the new way, given that they are already put in the old way”. This is the shortest description of the one given the other, as in @sec-ba-growth. Kolmogorov and Levin proved that for costs of this kind the difference between going and coming back is, up to a small error, exactly the difference between the two shortest descriptions [@zvonkinlevin1970]. [theorem] So the height is the length of the structure’s own description. When the lengths of the descriptions differ enough, the structure where most time is spent is the one with the shortest description. [model]
+
+People who study how languages evolve have reached a similar conclusion. Assume that each generation picks a language at random, and that a language is more likely to be picked the more certain the learners are of it. Then what remains in the long run is settled only by what the learners preferred beforehand, and has nothing to do with which language was spoken first [@griffiths2007]. [model]
+
+This conclusion sounds reassuring: wherever one starts, simplicity wins in the end. It is unreliable in four places.
+
+**It counts only how much has to be said, and not how much time it takes.** Real translation is often cheap in one direction and expensive in the other. Compiling a finished program into machine instructions takes a moment. Recovering a program that people can read from machine instructions takes a great deal of work. Turning traditional Chinese characters into simplified ones can almost be done by looking them up one by one. In the other direction one simplified character may stand for two traditional ones, and only the context tells which. Cryptography is built on this asymmetry. If, with computing time limited, the difference between going and coming back were still always equal to the difference between the lengths of the descriptions, then functions that are easy to compute forward and hard to compute backward would not exist [@longpre1995]. [theorem]
+
+The “height” is then no longer the length of the description. Suppose for example that A is shorter to write and B is longer, that changing from A to B costs 1, and that changing from B to A costs 5. In the long run 99.99% of the time is spent in B, the longer one. [model] A structure that is cheap to change to and expensive to change back from can last for a long time without being simple.
+
+**Sometimes there is no “height” at all.** With three structures or more, the costs can be like a one-way street that runs in a circle. Take A, B and C. From A to B, from B to C and from C to A the cost is 1, and in each opposite direction it is 2. Going round one way is cheap and going round the other way is expensive, and no set of heights can produce such costs. At first each of the three has a third of the time. Now add 2 to the cost between A and B, in both directions and nowhere else, and A takes up 88%. The same change made among three structures that do have heights does not alter the shares at all. [model] So when there is no height, how hard each single path is affects where things settle in the end.
+
+**It rests on two assumptions: every other structure comes to mind with the same chance; and the greater the cost, the smaller the chance of changing, which shrinks by the same rule everywhere.** Bergin and Lipman proved that if the chance of an accidental change may vary arbitrarily with the situation, then any situation that is stable without accidents can be the one selected in the long run [@bergin1996]. [theorem] So the inference cannot be turned around: that a structure has lasted long does not show that it is simple.
+
+**The “long run” may be too long.** In @fig-waiting, 40 people who all deal with one another have to wait 250 million rounds. No field of study has that much time. What would be selected in the long run has almost nothing to do with what one generation gets to see.
+
+The last point matters most for this book. In models of this kind, as long as accidents keep happening, nothing stays the same forever. So to say that a structure is locked in, one always has to say for how long: the wait before leaving it is far longer than people can wait. The next section gives three conditions for lock-in, and the condition that people have not switched refers to this stretch of time. The question of @sec-waysout is how to shorten the wait.
+
 ## Three conditions for lock-in {#sec-lk-conditions}
 
 A **standstill**, in this book, means that a field has not adopted a new structure for a long time. The word describes what is seen and says nothing about the cause: something may have been in the way, or the old methods may simply have been good. A single problem that has long gone without an answer is not a standstill in this sense, because much may be changing elsewhere in the same field. Getting past a standstill means that a new structure has been adopted.
@@ -118,7 +184,7 @@ The phrase “costs that cannot be avoided” in the third condition needs some 
 
 One kind cannot be avoided under any arrangement, such as the hundred-odd hours of retraining, or the years it takes to rewrite a textbook. The other kind is created by the existing arrangements. Others have not switched yet, so I have to translate. The examination accepts only one notation, so using another counts as a wrong answer. The license agreement does not allow transfer, so I cannot get the material. Agree on a day, change a rule or sign an agreement, and the second kind of cost is gone.
 
-The model above contains both kinds. If everyone switches together, the cost of translation disappears, and only the cost of learning is left. If the cost of learning, spread over all the uses, is smaller than the benefit of the new structure, then switching together is worth it for everyone. A person who switches first has to pay the cost of translation, and still loses. This is the most typical form of lock-in: switching together pays, and switching alone does not. The section on the cost of learning gave an example with only 5 uses. That is not lock-in. Each use carries 2 for learning and brings a benefit of only 1, so switching together is not worth it either. Staying put is right. [model]
+The model above contains both kinds. If everyone switches together, the cost of translation disappears, and only the cost of learning is left. If the cost of learning, spread over all the uses, is smaller than the benefit of the new structure, then switching together is worth it for everyone. A person who switches first has to pay the cost of translation, and as long as it is larger than what is left of the benefit, still loses. This is the most typical form of lock-in: switching together pays, and switching alone does not. The section on the cost of learning gave an example with only 5 uses. That is not lock-in. Each use carries 2 for learning and brings a benefit of only 1, so switching together is not worth it either. Staying put is right. [model]
 
 If any one of the three conditions is missing, the situation is a different one:
 
@@ -134,7 +200,7 @@ By these three conditions, all that can be said of Sweden in 1955 is that the ca
 
 ## Measuring stagnation {#sec-lk-measuring}
 
-Can data show that a field is slowing down, without relying on impressions? In recent years there have been three approaches.
+Can data show that a field is slowing down, without relying on impressions? In recent years there have been three approaches. The first row of the table uses a correlation: 1 means that the ranks in the two years are exactly the same, and 0 means that they are unrelated.
 
 | What is looked at | What the data say | What to be careful about |
 |---|---|---|
@@ -142,7 +208,7 @@ Can data show that a field is slowing down, without relying on impressions? In r
 | How many people the same progress takes | The density of transistors on a chip doubles about every two years. Keeping up this pace today takes more than 18 times as many researchers as in the early 1970s [@bloom2020] | This says that progress has become more expensive. Progress itself has not stopped |
 | Whether new papers can replace old ones | It happens less and less often that later work cites only the new paper and no longer cites the old papers it was based on [@park2023] | Holst and coauthors hold that part of the measured decline is an artifact of the data, because the database contains a number of papers whose references were not recorded [@holst2026]. The original authors replied in the same issue that they still find a clear decline with the critics’ data and method [@park2026reply] |
 
-A correlation of 1 means that the ranks in the two years are exactly the same, and 0 means that they are unrelated. The first row says that the larger a field is, the harder it is for the papers at the top to be displaced. The third approach is still being debated. [record]
+The first row says that the larger a field is, the harder it is for the papers at the top to be displaced. The third approach is still being debated. [record]
 
 The three approaches share a weakness: the numbers alone do not give the cause. One possibility is that people are being held inside the old structure. Another is that the easy problems in the old structure have been solved, and the ones left are hard by nature. In both cases classic papers are hard to replace, and progress becomes more and more expensive. To tell the two apart takes another way of looking.
 
@@ -160,11 +226,11 @@ The method is to find a moment at which an obstacle was suddenly lowered, and to
 
 The third row has three explanations, so “no change” does not show much. The first row carries the most weight, but it too answers only half of the question: people really had been held back. Whether this was lock-in depends on a further question, namely which kind of cost had held them back. If it was a cost that could not be avoided and that later happened to become cheaper, then staying put had been reasonable. Only if it was a mere arrangement, which would have cost little to remove, may staying put have been lock-in. [judgment]
 
-Comparing the time before and after a change that came from outside is a common method in the social sciences, called a natural experiment. The two studies below each had a question of their own. One studied the effect of making materials openly available, and the other the influence of star scientists on their fields. Looking at whether new research appears once an obstacle is removed has long been done in economics. For example, Galasso and Schankerman compared US patents before and after they were ruled invalid. Later patents citing these patents increased by half on average. The increase appeared only in computers, electronics and medical devices, and drugs, chemistry and mechanical engineering showed no clear change [@galasso2015]. [record] The same obstacle was removed, and some fields responded while others did not. It seems that nobody has yet explicitly proposed using this comparison to tell “held back” from “used up”, so for now it counts as this book’s own use.
+Comparing the time before and after a change that came from outside is a common method in the social sciences, called a natural experiment. The two studies below each had a question of their own. One studied the effect of making materials openly available, and the other the influence of star scientists on their fields. Looking at whether new research appears once an obstacle is removed has long been done in economics. For example, Galasso and Schankerman compared US patents before and after they were ruled invalid. Later patents citing these patents increased by half on average. The increase appeared only in computers, electronics and medical devices, and drugs, chemistry and mechanical engineering showed no clear change [@galasso2015]. [record] The same obstacle was removed, and some fields responded while others did not. Using this comparison to tell “held back” from “used up” is this book’s own use of it.
 
 **Mice.** People who study cancer and genes often use genetically modified mice. In the 1990s the patents on two kinds of these mice were controlled by DuPont. Users had to sign a license agreement and report on their progress every year. They could not freely pass the mice on to colleagues, and if a product came of the work later, they had to share the revenue. Researchers were very unhappy with this, and held that it interfered with their choice of topics. In 1998 and 1999 the US National Institutes of Health reached two agreements with DuPont, one after the other, and from then on it was much easier for academic researchers to use the two kinds of mice. One of them had already been available from another source, so for it the change was smaller. The rules for two further kinds of mice did not change, which makes them suitable for comparison.
 
-Murray and coauthors [@murray2016] collected 2,171 papers that introduced mice of various kinds, 130 of them about the two kinds affected by the agreements, and looked at who cited them later. The last author of a paper is usually the head of the laboratory. If this person had not cited a given paper before, they count as a new researcher for that paper. New keywords are counted in the same way. Relative to the mice used for comparison, citations from new researchers rose by 38% after the agreements. Citations from existing researchers rose by 13%, which is not statistically significant. Citations with new keywords rose by 26%, and those with old keywords did not rise. [record] These figures come from the authors’ working paper of 2009 [@murray2009]. The conclusions of the paper formally published in 2016 point in the same direction. The increase came mainly from new people and new topics, which fits the first row of the table. What had held them back was a license agreement, and two negotiations removed it, so this example comes very close to lock-in. There is one more thing to reckon with: if patents become weaker, will people make fewer inventions of this kind later? The authors’ result is that there was no decrease. But this concerns only these two kinds of mice in academic research, and cannot be extended to all patents.
+Murray and coauthors [@murray2016] collected 2,171 papers that introduced mice of various kinds, 130 of them about the two kinds affected by the agreements, and looked at who cited them later. The last author of a paper is usually the head of the laboratory. If this person had not cited a given paper before, they count as a new researcher for that paper. New keywords are counted in the same way. Relative to the mice used for comparison, citations from new researchers rose by 38% after the agreements. Citations from existing researchers rose by 13%, a difference so small that it may be mere chance, which statistics calls not significant. Citations with new keywords rose by 26%, and those with old keywords did not rise. [record] These figures come from the authors’ working paper of 2009 [@murray2009]. The conclusions of the paper formally published in 2016 point in the same direction. The increase came mainly from new people and new topics, which fits the first row of the table. What had held them back was a license agreement, and two negotiations removed it, so this example comes very close to lock-in. There is one more thing to reckon with: if patents become weaker, will people make fewer inventions of this kind later? The authors’ result is that there was no decrease. But this concerns only these two kinds of mice in academic research, and cannot be extended to all patents.
 
 **The deaths of star scientists.** Azoulay and coauthors studied 452 life scientists who died at the height of their careers [@azoulay2019]. Compared with other fields in a similar situation, papers published in the field by their collaborators fell by about 21% after their deaths, and papers by others rose by 8.6% on average. After five years the increase was already enough to make up for the decrease. The additional papers were more often highly cited, and their authors were more often people who had not been in the field before. These papers still worked on the original problems of the field, but the literature they cited was mostly newer and from other fields. The total number of papers by these people did not increase, however. They came to this field and did less on their original topics. The direction of research changed, and the total amount did not. [record]
 
@@ -238,7 +304,7 @@ The third condition is almost always disputed. It requires those who claim “lo
 
 Some standstills did come to an end. How did they end?
 
-## Side topic: deriving the adoption threshold and the waiting time {#sec-lk-derivation}
+## Side topic: Deriving the adoption threshold and the waiting time {#sec-lk-derivation}
 
 **The standard model.** Two people each choose the old structure or the new one. If they choose the same, each gets $v$. If they choose differently, each gets 0. Whoever chooses the new structure gets an additional $\varepsilon$, with $0 < \varepsilon < v$. When the share of the others who choose the new structure is $p$, choosing the new one yields $pv + \varepsilon$ and choosing the old one yields $(1-p)v$. The former is larger when $p > 1/2 - \varepsilon/(2v)$.
 
@@ -274,4 +340,20 @@ This requires $p^* > \delta/2$. Putting in $p^* = 0.375$ and $\delta = 0.1$ give
 
 In a ring, when one person happens to switch first, both neighbors of that person see a share of 1/2. When $p^* < 1/2$, a neighbor who reconsiders tends to follow, and the first person, on reconsidering, tends to go back. Each of the three is equally likely to be the first to reconsider, so in about two cases out of three a neighbor follows first. Once two people side by side have switched, each of them has at least one neighbor who also uses the new structure. The share they see is not below 1/2, and they tend to stay. The people just beyond them see 1/2 as well and tend to join, so the stretch grows on both sides. The more people there are, the more places there are where someone may try first, so a larger number of people hardly slows it down. When $p^* > 1/2$, the people at the ends of the stretch tend to go back, and it shrinks.
 
-**The long-run result.** Economists have proved that in models of this kind, when accidental trials are very rare, the group almost always rests in one and the same choice in the long run, namely the one with a threshold below one half [@young1993; @kandori1993]. So without the cost of learning, the new structure is selected in the long run. Once the cost of learning has raised the threshold above one half, it is the old structure that is selected in the long run. [model]
+**The long-run result.** Economists have proved that in models of this kind, when accidental trials are very rare, the group almost always rests in one and the same choice in the long run, namely the one with a threshold below one half [@young1993; @kandori1993]. So without the cost of learning, the new structure is selected in the long run. Once the cost of learning has raised the threshold above one half, it is the old structure that is selected in the long run. [model] In @sec-lk-selection a whole circle changes together, and the “cost” there already sums up these individual choices.
+
+## Side topic: Restoring the conditions may not restore the state {#sec-lk-hysteresis}
+
+Lake Veluwe in the Netherlands used to be clear, and water plants grew on more than half of its bottom. In the 1960s more and more nutrients flowed into the lake, the water turned cloudy, and the plants disappeared over large areas. By the summer of 1969 there was already more than 0.20 milligrams of phosphorus per liter, and after that the plants were gone completely. Later the inflow was reduced. When the phosphorus fell below 0.20 milligrams, the plants did not come back. Only after it had fallen below 0.10 milligrams did they grow again, around 1990 [@ibelings2007]. [record] With the same nutrients, whether the lake is clear or cloudy depends on what it has been through. This is called **hysteresis** [@scheffer2001].
+
+The model in the text has hysteresis as well. Let the extra benefit of the new structure in each use be $\varepsilon$, and let it change slowly with the conditions. $t$ is still 4.
+
+- When everyone uses the old one, it pays for one person to change alone only if $\varepsilon$ is greater than 4.
+- When everyone uses the new one, it pays for one person to go back alone only if $\varepsilon$ is less than $-4$, that is, if the new structure has become much worse.
+- Between $-4$ and 4 both states can last. Which one it is depends on the side from which it was reached.
+
+So if $\varepsilon$ rises from 1 to 5 and then falls back to 1, the conditions are exactly the same as before, but the state has changed from old to new. [model] This shows that a temporary push can have a lasting result. It shows the opposite as well. A temporary shock, such as a war or a loss of funding, can also make a good structure disappear, and it does not come back by itself when the conditions are restored.
+
+In general, then, does the face of a system change greatly when the conditions change slightly? Mathematicians call it **structural stability** when a small disturbance leaves the overall picture as it is. “Structural” here has nothing to do with the three things of this book. The dimension mentioned below is roughly the number of quantities that change at the same time. On a closed surface such as the sphere, any system that changes continuously in time can be made structurally stable by a small alteration. Peixoto proved this in 1962 [@peixoto1962]. People hoped that the same would hold in higher dimensions. In 1966 Smale gave a counterexample: from dimension four on, some systems are not stable, and whatever small alteration is made, the result is still not stable [@smale1966]. Later counterexamples were found in dimension three as well [@pughpeixoto2008]. [theorem]
+
+So the statement that “a small alteration is enough to make it stable” is guaranteed only when very few quantities change. In a real field of study many quantities change at the same time. One cannot infer from the small models of this chapter that a field changes only slightly when its conditions change slightly. [judgment]

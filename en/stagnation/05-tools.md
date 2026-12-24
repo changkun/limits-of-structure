@@ -54,6 +54,23 @@ This affects structures directly. Someone reading a proof has to keep in mind, a
 
 So “this concept cannot be seen” sometimes means only this: in the old notation, seeing it requires thinking of too many things at once.
 
+### How hard it is to think of a new word {#sec-to-chessboard}
+
+@sec-co-chessboard discussed the mutilated chessboard: color the squares black and white, and a few sentences are enough to show that the dominoes cannot cover it. This new word can be defined in terms of rows and columns, so in principle anyone should be able to think of it. What happens in practice?
+
+In 1990 Kaplan and Simon used the problem in an experiment [@kaplansimon1990]. The participants were 23 university students, who were given hints when they could not get any further. There were four kinds of board, and the instructions never mentioned that there was any difference between the squares.
+
+| Board | Participants | Average time until they stated the proof | Average number of hints |
+|---|---|---|---|
+| Blank | 7 | 37 minutes | 3.1 |
+| Colored in two colors | 5 | 23 minutes | 2.0 |
+| “Black” and “pink” written in the squares | 6 | 23 minutes | 1.5 |
+| “Bread” and “butter” written in the squares | 5 | 17 minutes | 1.0 |
+
+The blank board was clearly the hardest. As soon as there was some marking that divided the squares into two kinds, the time was shorter by more than a third, and it did not matter whether the marking was a color. Of the time taken, nearly eighty percent went by before the thought first came that “there are two kinds of square”, and only a small part went into writing out the proof. [record] No tool was missing here, and nothing went beyond the capacity of memory. What was missing was the new word.
+
+How do people come to think of it? The two authors argue that those who solve the problem quickly pay more attention to what stays the same in every failure, for example that the two squares left uncovered always have the same color. They have detailed spoken records from 8 people, which agree with this view, but there were too few people for this to be more than a clue. The view makes sense. The old way of looking at the problem is “how to place the dominoes”, and inside it there are countless arrangements to try, each of which looks promising. To leave it, one first has to notice that all the failures have something in common. [judgment]
+
 ## Notation is a tool too {#sec-to-notation}
 
 Notation lets people put on paper what they cannot keep in mind. It can also let them see things.
