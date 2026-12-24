@@ -70,3 +70,55 @@ $$
 \frac{(1-p)^{-n} - 1}{p}
 $$
 steps. For 1,000 parts in a single run, with $p = 0.01$, this is about 2.32 million. If the parts are first put together into units of 10, the units then 10 at a time into larger units, and these finally into a watch, there are 111 assemblies in all, each of 10 items, which comes to about 1,174 steps. This assumes that a unit does not fall apart once it is finished, and the step that is interrupted is counted as well.
+
+## People who know both {.unnumbered}
+
+Used in @tbl-bilingual. Everyone stands in a ring, deals with the two neighbors, and gets the average benefit. Each use of the new structure brings an extra 1, and when two people have no structure in common, each side pays $t = 4$. Whoever uses both pays an extra $k$ each time, needs no translation with anyone, and gets 1 when the other person can use the new structure.
+
+At the start three neighbors use the new structure and the rest use the old, and people take turns to choose what pays best at the moment. For 40 people the computed results are these. With $k = 0.2$ and $0.4$, everyone changes to the new structure. With $k = 0.6$, $1$ and $1.4$, the new structure stops between two people who use both and spreads no further. With $k = 1.6$ and $3$, everyone changes to the new structure again. The boundaries are exactly the 0.5 and 1.5 worked out in the text.
+
+## Two valleys {.unnumbered}
+
+Used in @fig-valleys; for the derivation in the general case, see @sec-pf-longrun. B is $h$ units higher than A, and the pass is $m$ units higher than A, with $m \ge h$. At each step the probability of changing from A to B is $10^{-m}$, and from B to A it is $10^{-(m-h)}$. The long-run share of time in A is $1/(1 + 10^{-h})$, which does not depend on $m$. Leaving A takes $10^{m}$ steps on average, and leaving B takes $10^{m-h}$.
+
+When changing from A to B costs 1 and changing from B to A costs 5, the share of time in B is $1/(1 + 10^{-4})$, about 99.99%.
+
+The example of three structures joined into a one-way street: at each step one of the other two is picked with equal chances, and the cost decides whether the change is made. The long-run shares are found by solving linear equations.
+
+| Added to the cost between A and B, both ways | One-way street: A, B, C | Heights 0, 0.5 and 1: A, B, C |
+|---|---|---|
+| 0 | 33%, 33%, 33% | 71%, 22%, 7% |
+| 1 | 76%, 9%, 15% | 71%, 22%, 7% |
+| 2 | 88%, 2%, 10% | 71%, 22%, 7% |
+
+## Passing on from generation to generation {.unnumbered}
+
+Used in @fig-passing; for the derivation, see @sec-pf-passing. Each person tells the “yes” or “no” they have heard to $b$ people, and each time it is misheard with probability $\varepsilon$. The figure shows the probability of being right when one guesses by what the majority of generation $k$ says, with ties counted as one half. It is computed exactly from the distribution of the number of people in generation $k$ who are right. No simulation is used.
+
+| $b$ | $\varepsilon$ | $b(1-2\varepsilon)^2$ | Generation 3 | Generation 6 | Generation 9 |
+|---|---|---|---|---|---|
+| 1 | 10% | 0.64 | 75.6% | 63.1% | 56.7% |
+| 2 | 5% | 1.62 | 94.1% | 93.7% | 93.6% |
+| 2 | 25% | 0.50 | 62.0% | 54.1% | 51.4% |
+| 3 | 15% | 1.47 | 86.9% | 84.1% | 83.3% |
+| 3 | 30% | 0.48 | 61.1% | 53.5% | 51.2% |
+
+When there is an original to compare with: each generation has only one person, who copies the original directly with probability $c$ and the last generation with probability $1 - c$, and every copy is wrong with probability $\varepsilon$. Write $\theta = 1 - 2\varepsilon$, and write $x$ for “the probability of being right minus the probability of being wrong”. In each generation $x$ becomes $\theta(c + (1-c)x)$. It starts at 1, falls from generation to generation, and tends to
+$$
+x = \frac{\theta c}{1 - \theta(1 - c)},
+$$
+so the probability of being right tends to $(1 + x)/2$. With the $\varepsilon = 1\%$ and $c = 10\%$ of the text, this gives 91.5%. When $c$ is greater than 0, $x$ is always greater than 0, and there is no threshold any more.
+
+## The chance of a general standstill {.unnumbered}
+
+Used in @sec-cl-answer. There are $n$ fields, and each has a chance $q$ of being at a standstill. With probability $\rho$ one common cause settles the fate of all fields, so that they stall together or not at all. With probability $1 - \rho$ each is independent. The chance that all are at a standstill is
+$$
+\rho q + (1 - \rho) q^n \ge \rho q .
+$$
+This is the formula used in reliability engineering to estimate failures from a common cause [@mosleh1989], on the assumption that when the common cause strikes, everything fails. The text takes $q = 0.5$ and $n = 20$. With $\rho = 0$ this is $0.5^{20}$, about 0.95 in a million. With $\rho = 0.1$ it is about 5%.
+
+The conclusion uses another simple formula. If $n$ errors have the same size and any two of them have correlation $r$, the error of their average equals that of the average of
+$$
+\frac{n}{1 + (n-1)\,r}
+$$
+errors that have nothing to do with one another [@kalton2005]. For large $n$ this tends to $1/r$. With $r = 0.1$ and $n = 100$ it is 9.2.
